@@ -1,0 +1,13 @@
+# given up, then once more: the sides change, so the computer begins, and has to (match.save then holds its move)
+wait 400
+tap 320 50
+wait 500
+press Start
+press Down
+press A
+wait 600
+shot 01-over
+press A
+wait 3500
+shot 02-again
+quit

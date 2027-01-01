@@ -1,0 +1,44 @@
+# against the computer: a hint, its answer, one taken back, given up
+wait 400
+tap 166 100
+wait 250
+shot 01-setup
+tap 320 430
+wait 500
+press Y
+wait 1300
+shot 02-hint
+press Y
+wait 150
+shot 03-thinking
+wait 2200
+shot 04-answered
+press L
+wait 700
+shot 05-back
+press Y
+wait 1300
+press Y
+wait 2400
+press Y
+wait 1300
+press Y
+wait 2400
+shot 06-later
+press Start
+wait 200
+shot 07-menu
+press Down
+press A
+wait 2500
+shot 08-lost
+press L
+press L
+wait 200
+shot 09-review
+press B
+wait 300
+page home
+wait 300
+shot 10-home
+quit

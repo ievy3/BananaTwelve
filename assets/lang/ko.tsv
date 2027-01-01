@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = 한국어
+Back	뒤로
+B  Back	B  뒤로
+About	앱 정보
+About and updates	앱 정보와 업데이트
+Made by {1}	만든 사람: {1}
+Made with	사용한 것
+The licenses are in {1}	라이선스는 {1}에 있어요
+Everything works without Wi-Fi	와이파이 없이 전부 돼요
+The app connects to nothing and sends nothing.	앱은 어디에도 연결하지 않고 아무것도 보내지 않아요.
+The computer plays fair	컴퓨터도 공평해요
+It knows the same board as you do, and thinks on this handheld alone.	여러분과 똑같은 판만 보고, 이 기기 안에서만 생각해요.
+Your game and your records are kept	하던 게임과 기록은 저장돼요
+On the card in {1}, also when the app is removed.	카드의 {1}에 있고, 앱을 지워도 남아요.
+Look for a new version	새 버전 찾기
+Looking for a new version	새 버전 찾는 중
+This is the newest version	최신 버전이에요
+Nothing has been released yet	아직 나온 버전이 없어요
+Download {1}	{1} 받기
+Downloading {1}	{1} 받는 중
+Restart now	지금 다시 시작
+Try again	다시 시도
+Updates	업데이트
+Not available	쓸 수 없음
+Update by itself	자동 업데이트
+New versions are fetched, and put in at the next start	새 버전을 받아 두고 다음에 켤 때 적용해요
+{1} MB. Your settings, your records and your game stay as they are.	{1}MB예요. 설정, 기록, 하던 게임은 그대로 남아요.
+The update is ready and is put in at the next start.	업데이트가 준비됐어요. 다음에 켤 때 적용돼요.
+This copy can't update itself. New versions come from where it was installed.	이 앱은 스스로 업데이트할 수 없어요. 설치한 곳에서 새 버전을 받으세요.
+There isn't enough space on the card.	카드에 공간이 부족해요.
+The download was damaged. Nothing was changed.	받은 파일이 손상됐어요. 바뀐 것은 없어요.
+GitHub can't be reached. Check the Wi-Fi.	GitHub에 연결할 수 없어요. 와이파이를 확인하세요.
+Version {1} is ready. It's put in at the next start.	{1} 버전을 받았어요. 다음에 켤 때 적용돼요.
+The update couldn't be downloaded	업데이트를 받지 못했어요
+Go on	이어서 하기
+Two players	둘이서 하기
+Against {1}	상대: {1}
+Move {1}	{1}수째
+Against the computer	컴퓨터와 하기
+Five monkeys to beat	원숭이 다섯이 기다려요
+On this handheld	기기 한 대로
+Puzzles	수읽기 문제
+{1} of {2} solved	{2}개 중 {1}개 풀었어요
+How to play	놀이 방법
+With pictures	그림으로 보기
+Records	기록
+Won and lost	이긴 판과 진 판
+Settings	설정
+Banana Twelve	바나나 열두칸
+Twelve cells, four pieces each, and peels to slip on.	열두 칸, 말 네 개, 미끄러운 껍질.
+Won	승
+Lost	패
+Drawn	무승부
+In a row	연승
+F + Start  Quit	F + Start  끝내기
+This game is without peels	이번 판은 껍질 없이 해요
+No peel in your hand. Take a banana to get one	손에 껍질이 없어요. 바나나를 잡으면 생겨요
+Thinking	생각하는 중
+There is nothing to take back	아직 무를 수 없어요
+Turn the board	판 돌리기
+Agree on a draw	무승부로 끝내기
+Give up	기권하기
+Start again	처음부터 다시
+To the first page	첫 화면으로
+Play again	한 판 더
+First page	첫 화면
+Earlier	이전 수
+Later	다음 수
+Leave a peel	껍질 남기기
+Play it	이대로 두기
+Hint	힌트
+Take back	무르기
+Menu	메뉴
+You win!	이겼어요!
+You lost	졌어요
+{1} wins!	{1} 승리!
+A big mistake	큰 실수
+A mistake	실수
+Move {1} of {2}	{2}수 중 {1}수째
+{1} is thinking	{1} 생각 중
+The chief is in your camp! Take it now	대장이 내 진영에 들어왔어요! 지금 잡으세요
+The chief is in your camp, and nothing can take it	대장이 내 진영에 들어왔고 잡을 수 없어요
+Your chief is in danger!	대장이 위험해요!
+A peel will stay where you leave	떠난 칸에 껍질이 남아요
+Tap where it should go	갈 곳을 누르세요
+{1} to move	{1} 차례
+Your move	내 차례
+Begins	선공
+Second	후공
+{1} won	{1}승
+The dots show a better move than the one played next	점선이 다음에 둔 수보다 더 좋은 수예요
+One move back, the dots show what was better	한 수 전으로 가면 더 좋았던 수가 점선으로 보여요
+The next move was a good one	다음 수는 잘 둔 수예요
+A bar for each move: who stood better. Dots: mistakes	막대는 수마다 누가 유리했는지, 점은 실수예요
+Looking at the moves	둔 수를 살펴보는 중
+L/R  Through the moves	L/R  수 넘겨 보기
+Who stands better	형세
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	바나나를 잡으면 껍질이 생겨요. X를 누르고 두면 남고, 밟으면 미끄러져요
+Take the chief, or bring yours into the other camp	대장을 잡거나, 내 대장을 상대 진영에 넣으세요
+Last moves	최근 수
+put on {1}	{1}에 놓기
+Win with one move	한 수 만에 이기기
+Win in {1} moves	{1}수 안에 이기기
+Puzzle {1}	문제 {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	내 자리는 아래쪽이고 먼저 둬요. 대장을 잡거나, 내 대장을 상대 진영에 안전하게 넣으세요.
+You	나
+Other side	상대
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	상대 대장을 잡거나, 내 대장이 잡히지 않게 상대 진영에 들어가면 이겨요.
+X  Get a peel ready	X  껍질 준비
+Solved, with a hint	힌트를 보고 풀었어요
+Solved!	풀었어요!
+Not that one. Try again!	그 수는 아니에요. 다시!
+One move left	한 수 남았어요
+{1} moves left	{1}수 남았어요
+Next puzzle	다음 문제
+Once more	다시 풀기
+All puzzles	문제 목록
+From the start	처음부터
+Games	판 수
+Longest row	최다 연승
+No help	도움 없이
+The aim	목표
+Take the other side's chief monkey, and you win.	상대의 대장 원숭이를 잡으면 이겨요.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	내 대장을 맨 끝 줄인 상대 진영에 넣어도 돼요. 바로 다음 수에 잡히지 않으면 이겨요.
+You move in turns, one piece at a time.	번갈아 가며 한 번에 말 하나씩 둬요.
+The pieces	말
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	모든 말은 한 칸씩 움직여요. 테두리 표시가 갈 수 있는 방향이에요. 막대는 직선, 점은 대각선이에요.
+The basket	바구니
+What you take goes into your basket and is yours.	잡은 말은 내 바구니에 들어와 내 말이 돼요.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	말을 움직이는 대신 바구니의 말을 빈칸에 놓을 수 있어요. 상대 진영과 껍질 위에는 놓을 수 없어요.
+A honey banana that was taken is a green one again.	잡힌 꿀바나나는 다시 풋바나나가 돼요.
+Ripening	익기
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	풋바나나는 앞으로만 가요. 상대 진영에 들어가면 익어요.
+The honey banana goes every way except diagonally back.	꿀바나나는 대각선 뒤만 빼고 어디로든 가요.
+Peels	껍질
+When you move a piece, you can leave a peel where it stood.	말을 움직일 때, 떠난 칸에 껍질을 남길 수 있어요.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	껍질을 밟은 말은 같은 방향으로 한 칸 더 미끄러지고, 거기 있는 상대 말을 잡아요. 판 끝이거나 자기편 말이 있으면 그 자리에 멈춰요. 밟은 껍질은 사라져요.
+Take a banana, and you have its peel. You can hold two.	바나나를 잡으면 껍질이 1장 생겨요. 2장까지 들 수 있어요.
+Draws and time	무승부와 시간
+The same position for the third time is a draw, and so are 100 moves each.	같은 모양이 세 번 나오면 무승부예요. 서로 100수씩 둬도 무승부예요.
+With a time limit, whoever runs out of time loses.	시간 제한이 있으면 시간을 다 쓴 쪽이 져요.
+The peel rule can be switched off before a game begins.	게임을 시작하기 전에 껍질 규칙을 끌 수 있어요.
+The buttons	조작
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	손가락으로는 말을 누르고 갈 곳을 누르거나 끌어 놓아요. 버튼으로는 십자키와 A를 써요.
+Y  Ask for a hint	Y  힌트 보기
+L/R  Page by page	L/R  한 장씩 넘기기
+L  Take a move back	L  한 수 무르기
+Start  Menu	Start  메뉴
+In the basket	바구니에 있는 말
+Ripe	익었어요
+On	켜짐
+Quiet	작게
+Off	꺼짐
+The handheld's	기기 설정대로
+The language of the app. Until you choose one it's the handheld's.	앱의 언어예요. 고르기 전에는 기기의 언어를 따라요.
+Dark for the evening, light for the day.	저녁에는 어둡게, 낮에는 밝게.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	메뉴 소리, 말 놓는 소리, 무슨 일이 생길 때의 알림음이에요.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	위 화면의 막대로 누가 유리한지 보여 줘요. 끄면 스스로 판단해야 해요.
+You are told when your chief could be taken with the next move.	다음 수에 대장이 잡힐 수 있으면 알려 줘요.
+Pieces move faster, and the computer doesn't wait before it moves.	말이 더 빨리 움직이고, 컴퓨터가 뜸을 들이지 않아요.
+New versions, who made the app and what it's made with.	새 버전, 만든 사람, 사용한 것을 볼 수 있어요.
+To the first page.	첫 화면으로 가요.
+Language	언어
+Colors	화면 색
+Light	밝게
+Dark	어둡게
+Sounds	소리
+Warn of danger	위험 알림
+Fast moves	빠른 진행
+{1} is out	{1} 버전이 나왔어요
+Restart to update	다시 시작하면 업데이트
+Yellow sits at the bottom and begins, violet at the top.	노랑이 아래쪽에서 먼저 두고, 보라는 위쪽이에요.
+The marks at a piece's edge show where it can go, so both of you can read them.	말 테두리의 표시가 갈 수 있는 방향이라 마주 앉아도 알아볼 수 있어요.
+The menu can turn the board around.	메뉴에서 판을 돌릴 수 있어요.
+Has just learned how the pieces move, and forgets half of it.	이제 막 말 움직이는 법을 배웠는데, 반은 까먹어요.
+Loves to lay peels, and often slips on its own.	껍질 남기기를 좋아하지만 자기가 자주 미끄러져요.
+Sees two moves ahead and punishes carelessness.	두 수 앞을 보고, 방심하면 바로 혼내 줘요.
+Plans three moves ahead and hardly ever errs.	세 수 앞을 내다보고 실수가 거의 없어요.
+Thinks as far as it can. Beat it if you can!	읽을 수 있는 데까지 다 읽어요. 이길 수 있으면 이겨 보세요!
+Who do you play?	누구와 할까요?
+Peel rule	껍질 규칙
+Leave peels behind: whoever steps on one slides on	껍질을 남길 수 있고, 밟으면 미끄러져요
+No limit	제한 없음
+90 seconds a move	한 수에 90초
+30 seconds a move	한 수에 30초
+Time	시간
+By chance	무작위
+The computer	컴퓨터
+Who begins	먼저 두는 쪽
+Begin	시작하기
+Chief monkey	대장 원숭이
+Pineapple	파인애플
+Coconut	코코넛
+Green banana	풋바나나
+Honey banana	꿀바나나
+Banana peel	바나나 껍질
+One cell any way	어디로든 한 칸
+One cell straight	앞뒤 양옆 한 칸
+One cell diagonally	대각선 한 칸
+One cell ahead	앞으로 한 칸
+All but diagonally back	대각선 뒤만 못 가요
+Step on it and you slide	밟으면 미끄러져요
+Baby Monkey	아기 원숭이
+Rascal Monkey	장난꾸러기 원숭이
+Forest Monkey	숲속 원숭이
+Clever Chimp	똑똑한 침팬지
+Dr. Banana	바나나 박사
+Violet	보라
+Yellow	노랑
+The chief was taken	대장이 잡혔어요
+The chief held out in the other camp	대장이 상대 진영에서 버텼어요
+There was no move left	둘 수 있는 수가 없었어요
+The same position for the third time	같은 모양이 세 번 나왔어요
+100 moves each, and nobody has won	서로 100수씩 뒀지만 승부가 안 났어요
+One side gave up	기권으로 끝났어요
+Ended as a draw	무승부로 끝냈어요
+The time ran out	시간이 다 됐어요

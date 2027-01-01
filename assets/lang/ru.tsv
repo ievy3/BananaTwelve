@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Русский
+Back	Назад
+B  Back	B  Назад
+About	Об игре
+About and updates	Версия и обновления
+Made by {1}	Автор: {1}
+Made with	Создано с помощью
+The licenses are in {1}	Лицензии находятся в {1}
+Everything works without Wi-Fi	Всё работает без Wi-Fi
+The app connects to nothing and sends nothing.	Игра никуда не подключается и ничего не отправляет.
+The computer plays fair	Компьютер играет честно
+It knows the same board as you do, and thinks on this handheld alone.	Он видит ту же доску, что и ты, и думает только на этой консоли.
+Your game and your records are kept	Партия и результаты сохраняются
+On the card in {1}, also when the app is removed.	Хранятся на карте в {1} и останутся, даже если удалить игру.
+Look for a new version	Проверить обновления
+Looking for a new version	Поиск новой версии
+This is the newest version	У тебя последняя версия
+Nothing has been released yet	Пока не вышло ни одной версии
+Download {1}	Скачать {1}
+Downloading {1}	Загрузка {1}
+Restart now	Перезапустить сейчас
+Try again	Попробовать ещё раз
+Updates	Обновления
+Not available	Недоступны
+Update by itself	Автообновление
+New versions are fetched, and put in at the next start	Новые версии скачиваются сами и ставятся при запуске
+{1} MB. Your settings, your records and your game stay as they are.	{1} МБ. Настройки, результаты и партия останутся как есть.
+The update is ready and is put in at the next start.	Обновление готово и установится при следующем запуске.
+This copy can't update itself. New versions come from where it was installed.	Эта копия не обновляется сама. Бери новые версии там, откуда она установлена.
+There isn't enough space on the card.	На карте недостаточно места.
+The download was damaged. Nothing was changed.	Загруженный файл повреждён. Ничего не изменилось.
+GitHub can't be reached. Check the Wi-Fi.	GitHub недоступен. Проверь Wi-Fi.
+Version {1} is ready. It's put in at the next start.	Версия {1} готова. Она установится при следующем запуске.
+The update couldn't be downloaded	Не удалось скачать обновление
+Go on	Продолжить
+Two players	Вдвоём
+Against {1}	Соперник: {1}
+Move {1}	Ход {1}
+Against the computer	Против компьютера
+Five monkeys to beat	Победи пять обезьян
+On this handheld	На одной консоли
+Puzzles	Задачи
+{1} of {2} solved	Решено {1} из {2}
+How to play	Как играть
+With pictures	В картинках
+Records	Результаты
+Won and lost	Победы и поражения
+Settings	Настройки
+Banana Twelve	Банановая дюжина
+Twelve cells, four pieces each, and peels to slip on.	Дюжина клеток, по четыре фигуры у каждого и скользкие шкурки.
+Won	Выиграно
+Lost	Проиграно
+Drawn	Ничья
+In a row	Побед подряд
+F + Start  Quit	F + Start  Выход
+This game is without peels	В этой партии нет шкурок
+No peel in your hand. Take a banana to get one	У тебя нет шкурки. Возьми банан, и она появится
+Thinking	Минутку, думаю
+There is nothing to take back	Возвращать пока нечего
+Turn the board	Повернуть доску
+Agree on a draw	Завершить вничью
+Give up	Сдаться
+Start again	Начать заново
+To the first page	В главное меню
+Play again	Сыграть ещё
+First page	Главное меню
+Earlier	Ход назад
+Later	Ход вперёд
+Leave a peel	Кинуть шкурку
+Play it	Пойти так
+Hint	Подсказка
+Take back	Вернуть ход
+Menu	Меню
+You win!	Победа!
+You lost	Поражение
+{1} wins!	{1} победили!
+A big mistake	Грубая ошибка
+A mistake	Ошибка
+Move {1} of {2}	Ход {1} из {2}
+{1} is thinking	{1} думает
+The chief is in your camp! Take it now	Чужой вожак в твоём лагере! Бери его!
+The chief is in your camp, and nothing can take it	Чужой вожак в твоём лагере, и взять его нечем
+Your chief is in danger!	Твой вожак в опасности!
+A peel will stay where you leave	За фигурой останется шкурка
+Tap where it should go	Выбери, куда пойти
+{1} to move	{1} ходят
+Your move	Твой ход
+Begins	Первый ход
+Second	Второй ход
+{1} won	Побед: {1}
+The dots show a better move than the one played next	Точки показывают ход лучше, чем следующий в партии
+One move back, the dots show what was better	Вернись на ход назад: точки покажут, как лучше было пойти
+The next move was a good one	Следующий ход был хорошим
+A bar for each move: who stood better. Dots: mistakes	Столбик на каждый ход: у кого был перевес. Точки — ошибки
+Looking at the moves	Разбираем ходы
+L/R  Through the moves	L/R  Листать ходы
+Who stands better	У кого перевес
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Возьми банан, и получишь его шкурку. Нажми X и сделай ход: шкурка останется позади, и кто на неё наступит, заскользит
+Take the chief, or bring yours into the other camp	Возьми чужого вожака или проведи своего в чужой лагерь
+Last moves	Последние ходы
+put on {1}	встаёт на {1}
+Win with one move	Победи за один ход
+Win in {1} moves	Победи за {1} хода
+Puzzle {1}	Задача {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Ты внизу, и первый ход за тобой. Возьми чужого вожака или безопасно проведи своего в чужой лагерь.
+You	Ты
+Other side	Соперник
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Чтобы победить, возьми чужого вожака или проведи своего в чужой лагерь так, чтобы его нельзя было взять.
+X  Get a peel ready	X  Приготовить шкурку
+Solved, with a hint	Решено с подсказкой
+Solved!	Решено!
+Not that one. Try again!	Не тот ход. Попробуй ещё!
+One move left	Остался один ход
+{1} moves left	Осталось ходов: {1}
+Next puzzle	Следующая задача
+Once more	Ещё раз
+All puzzles	Все задачи
+From the start	Сначала
+Games	Сыграно
+Longest row	Лучшая серия
+No help	Без помощи
+The aim	Цель игры
+Take the other side's chief monkey, and you win.	Возьми вожака соперника, и победа твоя.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	Или проведи своего вожака в чужой лагерь: это дальний ряд доски. Если следующим ходом его не могут взять, победа тоже твоя.
+You move in turns, one piece at a time.	Игроки ходят по очереди, по одной фигуре за ход.
+The pieces	Фигуры
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Все фигуры ходят на одну клетку. Метки по краю показывают куда: чёрточка — по прямой, точка — по диагонали.
+The basket	Корзина
+What you take goes into your basket and is yours.	Взятые фигуры попадают в твою корзину и становятся твоими.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	Вместо хода по доске можно поставить фигуру из корзины на пустую клетку, но не в чужой лагерь и не на шкурку.
+A honey banana that was taken is a green one again.	Взятый медовый банан снова становится зелёным.
+Ripening	Созревание
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	Зелёный банан ходит только вперёд. В чужом лагере он созревает и становится медовым.
+The honey banana goes every way except diagonally back.	Медовый банан ходит во все стороны, только не назад по диагонали.
+Peels	Шкурки
+When you move a piece, you can leave a peel where it stood.	Делая ход, можно оставить шкурку на клетке, с которой ушла фигура.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Фигура, наступив на шкурку, скользит ещё на клетку в ту же сторону и берёт чужую фигуру, если наткнётся на неё. У края доски или перед своей фигурой она не скользит. Шкурка в любом случае исчезает.
+Take a banana, and you have its peel. You can hold two.	Возьми банан, и получишь его шкурку. Хранить можно до двух.
+Draws and time	Ничья и время
+The same position for the third time is a draw, and so are 100 moves each.	Одна и та же позиция в третий раз — ничья. По 100 ходов у каждого — тоже ничья.
+With a time limit, whoever runs out of time loses.	Если время ограничено, проигрывает тот, у кого оно вышло.
+The peel rule can be switched off before a game begins.	Правило шкурок можно отключить перед началом партии.
+The buttons	Управление
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Пальцем: нажми на фигуру, затем на нужную клетку — или просто перетащи фигуру. Кнопками: крестовина и A.
+Y  Ask for a hint	Y  Подсказка
+L/R  Page by page	L/R  Листать страницы
+L  Take a move back	L  Вернуть ход
+Start  Menu	Start  Меню
+In the basket	В корзине
+Ripe	Созрел
+On	Вкл.
+Quiet	Тихо
+Off	Выкл.
+The handheld's	Как на консоли
+The language of the app. Until you choose one it's the handheld's.	Язык игры. Пока ты его не выберешь, он будет как на консоли.
+Dark for the evening, light for the day.	Тёмная для вечера, светлая для дня.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Щелчки в меню, стук фигур и сигналы, когда что-то происходит.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Полоса на верхнем экране показывает, у кого перевес. Без неё судить об этом придётся тебе.
+You are told when your chief could be taken with the next move.	Игра предупредит, если твоего вожака могут взять следующим ходом.
+Pieces move faster, and the computer doesn't wait before it moves.	Фигуры ходят быстрее, а компьютер не делает пауз перед ходом.
+New versions, who made the app and what it's made with.	Новые версии, автор игры и всё, что в ней использовано.
+To the first page.	В главное меню.
+Language	Язык
+Colors	Тема
+Light	Светлая
+Dark	Тёмная
+Sounds	Звуки
+Warn of danger	Сигнал опасности
+Fast moves	Быстрые ходы
+{1} is out	Вышла версия {1}
+Restart to update	Перезапусти для обновления
+Yellow sits at the bottom and begins, violet at the top.	Жёлтые внизу и ходят первыми, фиолетовые вверху.
+The marks at a piece's edge show where it can go, so both of you can read them.	Метки по краю фигуры показывают, куда она ходит: их легко понять с обеих сторон доски.
+The menu can turn the board around.	Доску можно повернуть через меню.
+Has just learned how the pieces move, and forgets half of it.	Только что выучил, как ходят фигуры, и половину уже забыл.
+Loves to lay peels, and often slips on its own.	Обожает кидать шкурки и часто скользит на своих же.
+Sees two moves ahead and punishes carelessness.	Видит на два хода вперёд и не прощает беспечности.
+Plans three moves ahead and hardly ever errs.	Планирует на три хода вперёд и почти не ошибается.
+Thinks as far as it can. Beat it if you can!	Просчитывает всё, что может. Победи, если сумеешь!
+Who do you play?	С кем сыграешь?
+Peel rule	Правило шкурок
+Leave peels behind: whoever steps on one slides on	Оставляй шкурки: кто наступил, скользит дальше
+No limit	Без ограничений
+90 seconds a move	90 секунд на ход
+30 seconds a move	30 секунд на ход
+Time	Время
+By chance	По жребию
+The computer	Компьютер
+Who begins	Кто начинает
+Begin	Начать
+Chief monkey	Вожак
+Pineapple	Ананас
+Coconut	Кокос
+Green banana	Зелёный банан
+Honey banana	Медовый банан
+Banana peel	Банановая шкурка
+One cell any way	На клетку куда угодно
+One cell straight	На клетку по прямой
+One cell diagonally	На клетку по диагонали
+One cell ahead	На клетку вперёд
+All but diagonally back	Нельзя назад по диагонали
+Step on it and you slide	Наступишь — заскользишь
+Baby Monkey	Обезьянёнок
+Rascal Monkey	Проказник
+Forest Monkey	Лесная макака
+Clever Chimp	Умник Шимпи
+Dr. Banana	Доктор Банан
+Violet	Фиолетовые
+Yellow	Жёлтые
+The chief was taken	Вожак взят
+The chief held out in the other camp	Вожак удержался в чужом лагере
+There was no move left	Ходов не осталось
+The same position for the third time	Одна и та же позиция в третий раз
+100 moves each, and nobody has won	По 100 ходов, и никто не победил
+One side gave up	Один из игроков сдался
+Ended as a draw	Игроки договорились о ничьей
+The time ran out	Время вышло

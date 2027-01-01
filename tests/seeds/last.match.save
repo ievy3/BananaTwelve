@@ -1,0 +1,9 @@
+two=0
+level=3
+peels=1
+mine=0
+clock=0
+row=0 0 0
+used=0 0
+moves=b2b3 b4b3 Ga2 Ga3 a2a3 a4a3* a1b2 b3b4 b1a1 a3a4 Ga2 c4b3* a2a3* a4a3 b2a3* b4c4* Pc3 c4c3
+worth=4 4 0 2 0 0 98 78 73 0 243 306 639 602 602 602 29991 29992 29999

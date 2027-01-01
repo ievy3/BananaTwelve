@@ -1,0 +1,24 @@
+# the puzzles: the list, one chosen, a hint, solved with it, the next one; a wrong move in that
+wait 400
+page puzzles
+wait 300
+shot 01-list
+press A
+wait 400
+shot 02-puzzle
+press Y
+wait 900
+shot 03-hint
+press Y
+wait 1200
+shot 04-solved
+press B
+wait 300
+tap 506 96
+wait 400
+shot 05-seventh
+press A
+press A
+wait 150
+shot 06-picked
+quit

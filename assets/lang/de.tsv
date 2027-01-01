@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Deutsch
+Back	Zurück
+B  Back	B  Zurück
+About	Info
+About and updates	Info und Updates
+Made by {1}	Entwickelt von {1}
+Made with	Erstellt mit
+The licenses are in {1}	Die Lizenzen stehen in {1}
+Everything works without Wi-Fi	Alles läuft ohne WLAN
+The app connects to nothing and sends nothing.	Die App stellt keine Verbindung her und sendet nichts.
+The computer plays fair	Der Computer spielt fair
+It knows the same board as you do, and thinks on this handheld alone.	Er sieht dasselbe Brett wie du und denkt nur auf diesem Gerät.
+Your game and your records are kept	Deine Partie und deine Statistik bleiben erhalten
+On the card in {1}, also when the app is removed.	Auf der Karte in {1}, auch wenn du die App entfernst.
+Look for a new version	Nach neuer Version suchen
+Looking for a new version	Neue Version wird gesucht
+This is the newest version	Das ist die neueste Version
+Nothing has been released yet	Es wurde noch nichts veröffentlicht
+Download {1}	{1} herunterladen
+Downloading {1}	{1} wird heruntergeladen
+Restart now	Jetzt neu starten
+Try again	Noch einmal versuchen
+Updates	Updates
+Not available	Nicht verfügbar
+Update by itself	Automatisch aktualisieren
+New versions are fetched, and put in at the next start	Neue Versionen laden und beim nächsten Öffnen installieren
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB. Deine Einstellungen, deine Statistik und deine Partie bleiben erhalten.
+The update is ready and is put in at the next start.	Das Update ist bereit und wird beim nächsten Öffnen installiert.
+This copy can't update itself. New versions come from where it was installed.	Diese Kopie kann sich nicht selbst aktualisieren. Neue Versionen gibt es dort, wo du sie herhast.
+There isn't enough space on the card.	Auf der Karte ist nicht genug Platz.
+The download was damaged. Nothing was changed.	Der Download war beschädigt. Es wurde nichts geändert.
+GitHub can't be reached. Check the Wi-Fi.	GitHub ist nicht erreichbar. Prüfe das WLAN.
+Version {1} is ready. It's put in at the next start.	Version {1} ist bereit. Sie wird beim nächsten Öffnen installiert.
+The update couldn't be downloaded	Das Update konnte nicht geladen werden
+Go on	Weiterspielen
+Two players	Zu zweit
+Against {1}	Gegen {1}
+Move {1}	Zug {1}
+Against the computer	Gegen den Computer
+Five monkeys to beat	Besiege fünf Affen
+On this handheld	An einem Gerät
+Puzzles	Aufgaben
+{1} of {2} solved	{1} von {2} gelöst
+How to play	So wird gespielt
+With pictures	Mit Bildern
+Records	Statistik
+Won and lost	Siege und Niederlagen
+Settings	Einstellungen
+Banana Twelve	Bananendutzend
+Twelve cells, four pieces each, and peels to slip on.	Zwölf Felder, je vier Figuren und Schalen zum Ausrutschen.
+Won	Gewonnen
+Lost	Verloren
+Drawn	Remis
+In a row	Siegesserie
+F + Start  Quit	F + Start  Beenden
+This game is without peels	Diese Partie läuft ohne Schalen
+No peel in your hand. Take a banana to get one	Keine Schale da. Du bekommst eine, wenn du eine Banane schlägst
+Thinking	Denkt nach
+There is nothing to take back	Es gibt nichts zurückzunehmen
+Turn the board	Brett drehen
+Agree on a draw	Auf Remis einigen
+Give up	Aufgeben
+Start again	Neu beginnen
+To the first page	Zum Hauptmenü
+Play again	Neue Partie
+First page	Hauptmenü
+Earlier	Zug zurück
+Later	Zug vor
+Leave a peel	Schale legen
+Play it	So ziehen
+Hint	Hinweis
+Take back	Zurücknehmen
+Menu	Menü
+You win!	Du hast gewonnen!
+You lost	Du hast verloren
+{1} wins!	{1} gewinnt!
+A big mistake	Ein grober Fehler
+A mistake	Ein Fehler
+Move {1} of {2}	Zug {1} von {2}
+{1} is thinking	{1} denkt nach
+The chief is in your camp! Take it now	Gegnerischer Oberaffe im Lager! Schlag ihn jetzt
+The chief is in your camp, and nothing can take it	Gegnerischer Oberaffe im Lager, nicht zu schlagen
+Your chief is in danger!	Dein Oberaffe ist in Gefahr!
+A peel will stay where you leave	Du lässt eine Schale zurück
+Tap where it should go	Tippe auf das Zielfeld
+{1} to move	{1} ist am Zug
+Your move	Du bist am Zug
+Begins	Zuerst dran
+Second	Danach dran
+{1} won	Siege: {1}
+The dots show a better move than the one played next	Die Punkte zeigen einen besseren Zug als den, der folgte
+One move back, the dots show what was better	Ein Zug zurück, und die Punkte zeigen, was besser war
+The next move was a good one	Der nächste Zug war gut
+A bar for each move: who stood better. Dots: mistakes	Ein Balken pro Zug: wer besser stand. Punkte: Fehler
+Looking at the moves	Züge werden geprüft
+L/R  Through the moves	L/R  Züge durchblättern
+Who stands better	Wer besser steht
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Schlag eine Banane, und du hast ihre Schale. Drücke X, dann zieh: Sie bleibt liegen, und wer darauf tritt, rutscht weiter
+Take the chief, or bring yours into the other camp	Schlag den Oberaffen oder bring deinen ins gegnerische Lager
+Last moves	Letzte Züge
+put on {1}	auf {1} gesetzt
+Win with one move	Gewinne mit einem Zug
+Win in {1} moves	Gewinne in {1} Zügen
+Puzzle {1}	Aufgabe {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Du spielst unten und ziehst zuerst. Schlag den Oberaffen oder bring deinen sicher ins gegnerische Lager.
+You	Du
+Other side	Gegner
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Du gewinnst, wenn du den Oberaffen schlägst oder deiner im gegnerischen Lager nicht zu schlagen ist.
+X  Get a peel ready	X  Schale bereitlegen
+Solved, with a hint	Gelöst, mit Hinweis
+Solved!	Gelöst!
+Not that one. Try again!	Nicht dieser Zug. Nochmal!
+One move left	Noch ein Zug
+{1} moves left	Noch {1} Züge
+Next puzzle	Nächste Aufgabe
+Once more	Nochmal
+All puzzles	Alle Aufgaben
+From the start	Von vorn
+Games	Partien
+Longest row	Beste Serie
+No help	Ohne Hilfe
+The aim	Das Ziel
+Take the other side's chief monkey, and you win.	Schlag den Oberaffen des Gegners, und du gewinnst.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	Oder bring deinen eigenen Oberaffen ins gegnerische Lager, die Reihe am anderen Ende. Kann er nicht gleich im nächsten Zug geschlagen werden, gewinnst du auch.
+You move in turns, one piece at a time.	Ihr zieht abwechselnd, immer mit einer Figur.
+The pieces	Die Figuren
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Jede Figur zieht ein Feld weit. Die Zeichen am Rand zeigen, wohin: Strich für gerade, Punkt für schräg.
+The basket	Der Korb
+What you take goes into your basket and is yours.	Was du schlägst, kommt in deinen Korb und gehört dir.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	Statt zu ziehen, kannst du eine Figur aus deinem Korb auf ein leeres Feld setzen, aber nicht ins gegnerische Lager und nicht auf eine Schale.
+A honey banana that was taken is a green one again.	Eine geschlagene Honigbanane ist wieder eine grüne Banane.
+Ripening	Reife Bananen
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	Die grüne Banane zieht nur nach vorn. Im gegnerischen Lager reift sie zur Honigbanane.
+The honey banana goes every way except diagonally back.	Die Honigbanane zieht in alle Richtungen, nur nicht schräg zurück.
+Peels	Schalen
+When you move a piece, you can leave a peel where it stood.	Wenn du eine Figur ziehst, kannst du auf ihr altes Feld eine Schale legen.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Tritt eine Figur auf eine Schale, rutscht sie in gleicher Richtung ein Feld weiter und schlägt eine gegnerische Figur, die dort steht. Am Rand oder vor einer eigenen Figur bleibt sie stehen. Die Schale ist danach weg.
+Take a banana, and you have its peel. You can hold two.	Schlag eine Banane, und du hast ihre Schale. Du kannst höchstens zwei haben.
+Draws and time	Remis und Zeit
+The same position for the third time is a draw, and so are 100 moves each.	Kommt dieselbe Stellung zum dritten Mal vor, ist es remis (unentschieden), ebenso nach je 100 Zügen.
+With a time limit, whoever runs out of time loses.	Mit Zeitlimit verliert, wer keine Zeit mehr hat.
+The peel rule can be switched off before a game begins.	Die Schalenregel lässt sich vor der Partie ausschalten.
+The buttons	Steuerung
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Mit dem Finger: Tippe auf eine Figur und dann auf ihr Ziel, oder zieh sie dorthin. Mit Tasten: Steuerkreuz und A.
+Y  Ask for a hint	Y  Hinweis zeigen
+L/R  Page by page	L/R  Umblättern
+L  Take a move back	L  Zug zurücknehmen
+Start  Menu	Start  Menü
+In the basket	Im Korb
+Ripe	Reif
+On	An
+Quiet	Leise
+Off	Aus
+The handheld's	Wie das Gerät
+The language of the app. Until you choose one it's the handheld's.	Die Sprache der App. Bis du eine wählst, gilt die des Geräts.
+Dark for the evening, light for the day.	Dunkel für den Abend, hell für den Tag.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Das Klicken in den Menüs, das Klopfen der Figuren und die Töne, wenn etwas passiert.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Ein Balken auf dem oberen Bildschirm zeigt, wer besser steht. Ohne ihn musst du es selbst herausfinden.
+You are told when your chief could be taken with the next move.	Du wirst gewarnt, wenn dein Oberaffe im nächsten Zug geschlagen werden könnte.
+Pieces move faster, and the computer doesn't wait before it moves.	Die Figuren bewegen sich schneller, und der Computer zieht, ohne zu warten.
+New versions, who made the app and what it's made with.	Neue Versionen, wer die App gemacht hat und womit.
+To the first page.	Zurück zum Hauptmenü.
+Language	Sprache
+Colors	Farben
+Light	Hell
+Dark	Dunkel
+Sounds	Töne
+Warn of danger	Vor Gefahr warnen
+Fast moves	Schnelle Züge
+{1} is out	{1} ist da
+Restart to update	Neustart fürs Update
+Yellow sits at the bottom and begins, violet at the top.	Gelb sitzt unten und beginnt, Violett sitzt oben.
+The marks at a piece's edge show where it can go, so both of you can read them.	Die Zeichen am Rand der Figuren zeigen, wohin sie ziehen können. So seht ihr es beide.
+The menu can turn the board around.	Im Menü könnt ihr das Brett drehen.
+Has just learned how the pieces move, and forgets half of it.	Hat gerade erst gelernt, wie die Figuren ziehen, und vergisst die Hälfte.
+Loves to lay peels, and often slips on its own.	Legt liebend gern Schalen und rutscht oft auf den eigenen aus.
+Sees two moves ahead and punishes carelessness.	Sieht zwei Züge voraus und bestraft Leichtsinn.
+Plans three moves ahead and hardly ever errs.	Plant drei Züge voraus und macht kaum Fehler.
+Thinks as far as it can. Beat it if you can!	Denkt so weit voraus, wie es geht. Besiege ihn, wenn du kannst!
+Who do you play?	Gegen wen spielst du?
+Peel rule	Schalenregel
+Leave peels behind: whoever steps on one slides on	Lege Schalen: Wer auf eine tritt, rutscht weiter
+No limit	Unbegrenzt
+90 seconds a move	90 Sekunden pro Zug
+30 seconds a move	30 Sekunden pro Zug
+Time	Bedenkzeit
+By chance	Zufall
+The computer	Der Computer
+Who begins	Wer beginnt?
+Begin	Los geht’s
+Chief monkey	Oberaffe
+Pineapple	Ananas
+Coconut	Kokosnuss
+Green banana	Grüne Banane
+Honey banana	Honigbanane
+Banana peel	Bananenschale
+One cell any way	Ein Feld, egal wohin
+One cell straight	Ein Feld gerade
+One cell diagonally	Ein Feld schräg
+One cell ahead	Ein Feld nach vorn
+All but diagonally back	Nur nicht schräg zurück
+Step on it and you slide	Wer darauf tritt, rutscht
+Baby Monkey	Affenbaby
+Rascal Monkey	Schlingel
+Forest Monkey	Waldaffe
+Clever Chimp	Schlaumeier
+Dr. Banana	Dr. Banane
+Violet	Violett
+Yellow	Gelb
+The chief was taken	Der Oberaffe wurde geschlagen
+The chief held out in the other camp	Der Oberaffe hat sich im gegnerischen Lager gehalten
+There was no move left	Es gab keinen Zug mehr
+The same position for the third time	Zum dritten Mal dieselbe Stellung
+100 moves each, and nobody has won	Je 100 Züge, und niemand hat gewonnen
+One side gave up	Eine Seite hat aufgegeben
+Ended as a draw	Als Remis beendet
+The time ran out	Die Zeit ist abgelaufen

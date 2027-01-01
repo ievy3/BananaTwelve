@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Português (Brasil)
+Back	Voltar
+B  Back	B  Voltar
+About	Sobre
+About and updates	Sobre e atualizações
+Made by {1}	Criado por {1}
+Made with	Feito com
+The licenses are in {1}	As licenças estão em {1}
+Everything works without Wi-Fi	Tudo funciona sem Wi-Fi
+The app connects to nothing and sends nothing.	O app não se conecta a nada e não envia nada.
+The computer plays fair	O computador joga limpo
+It knows the same board as you do, and thinks on this handheld alone.	Ele vê o mesmo tabuleiro que você e calcula tudo neste console.
+Your game and your records are kept	Partida e estatísticas ficam salvas
+On the card in {1}, also when the app is removed.	No cartão, em {1}, mesmo que você remova o app.
+Look for a new version	Procurar nova versão
+Looking for a new version	Procurando nova versão
+This is the newest version	Esta é a versão mais recente
+Nothing has been released yet	Nada foi lançado ainda
+Download {1}	Baixar {1}
+Downloading {1}	Baixando {1}
+Restart now	Reiniciar agora
+Try again	Tentar de novo
+Updates	Atualizações
+Not available	Indisponíveis
+Update by itself	Atualização automática
+New versions are fetched, and put in at the next start	Baixa as novas versões e instala quando o app abrir de novo
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB. Suas configurações, estatísticas e partida continuam como estão.
+The update is ready and is put in at the next start.	Atualização pronta. Será instalada quando o app abrir de novo.
+This copy can't update itself. New versions come from where it was installed.	Esta cópia não se atualiza sozinha. Procure as novas versões onde você a instalou.
+There isn't enough space on the card.	Não há espaço suficiente no cartão.
+The download was damaged. Nothing was changed.	O download veio corrompido. Nada foi alterado.
+GitHub can't be reached. Check the Wi-Fi.	Sem conexão com o GitHub. Confira o Wi-Fi.
+Version {1} is ready. It's put in at the next start.	Versão {1} pronta. Será instalada quando o app abrir de novo.
+The update couldn't be downloaded	Não foi possível baixar a atualização
+Go on	Continuar
+Two players	Dois jogadores
+Against {1}	Contra {1}
+Move {1}	Jogada {1}
+Against the computer	Contra o computador
+Five monkeys to beat	Vença cinco macacos
+On this handheld	Neste console
+Puzzles	Desafios
+{1} of {2} solved	{1} de {2} resolvidos
+How to play	Como jogar
+With pictures	Com desenhos
+Records	Estatísticas
+Won and lost	Vitórias e derrotas
+Settings	Configurações
+Banana Twelve	Banana Doze
+Twelve cells, four pieces each, and peels to slip on.	Doze casas, quatro peças para cada lado e cascas escorregadias.
+Won	Vitórias
+Lost	Derrotas
+Drawn	Empate
+In a row	Sequência
+F + Start  Quit	F + Start  Sair
+This game is without peels	Esta partida é sem cascas
+No peel in your hand. Take a banana to get one	Você não tem cascas. Capture uma banana para ganhar uma
+Thinking	Pensando
+There is nothing to take back	Não há nada para desfazer
+Turn the board	Girar o tabuleiro
+Agree on a draw	Combinar empate
+Give up	Desistir
+Start again	Recomeçar
+To the first page	Tela inicial
+Play again	Jogar de novo
+First page	Início
+Earlier	Anterior
+Later	Próxima
+Leave a peel	Deixar casca
+Play it	Jogar assim
+Hint	Dica
+Take back	Desfazer
+Menu	Menu
+You win!	Você venceu!
+You lost	Você perdeu
+{1} wins!	{1} venceu!
+A big mistake	Um erro grave
+A mistake	Um erro
+Move {1} of {2}	Jogada {1} de {2}
+{1} is thinking	{1} está pensando
+The chief is in your camp! Take it now	O chefe rival está na sua base! Capture agora
+The chief is in your camp, and nothing can take it	Chefe rival na sua base: nada pode capturá-lo
+Your chief is in danger!	Seu chefe está em perigo!
+A peel will stay where you leave	Uma casca vai ficar para trás
+Tap where it should go	Toque na casa de destino
+{1} to move	Vez do {1}
+Your move	Sua vez
+Begins	Começa
+Second	Joga depois
+{1} won	Vitórias: {1}
+The dots show a better move than the one played next	Os pontos mostram uma jogada melhor do que a seguinte
+One move back, the dots show what was better	Volte uma jogada: os pontos mostram o que era melhor
+The next move was a good one	A jogada seguinte foi boa
+A bar for each move: who stood better. Dots: mistakes	Cada barra é uma jogada: quem estava melhor. Pontos: erros
+Looking at the moves	Analisando as jogadas
+L/R  Through the moves	L/R  Percorrer as jogadas
+Who stands better	Quem está melhor
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Capture uma banana e fique com a casca. Aperte X, mova e ela fica para trás: quem pisar nela escorrega
+Take the chief, or bring yours into the other camp	Capture o chefe rival ou leve o seu até a base rival
+Last moves	Últimas jogadas
+put on {1}	colocada em {1}
+Win with one move	Vença em uma jogada
+Win in {1} moves	Vença em {1} jogadas
+Puzzle {1}	Desafio {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Você fica embaixo e joga primeiro. Capture o chefe rival ou leve o seu em segurança até a base rival.
+You	Você
+Other side	Rival
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Você vence se capturar o chefe rival ou se o seu chegar à base rival e nada puder capturá-lo.
+X  Get a peel ready	X  Preparar uma casca
+Solved, with a hint	Resolvido, com uma dica
+Solved!	Resolvido!
+Not that one. Try again!	Não é essa. Tente de novo!
+One move left	Falta uma jogada
+{1} moves left	Faltam {1} jogadas
+Next puzzle	Próximo desafio
+Once more	Repetir
+All puzzles	Ver todos
+From the start	Do começo
+Games	Partidas
+Longest row	Maior sequência
+No help	Sem ajuda
+The aim	O objetivo
+Take the other side's chief monkey, and you win.	Capture o macaco-chefe do rival e você vence.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	Ou leve seu chefe até a base rival, a fileira do lado oposto. Se ele não puder ser capturado na jogada seguinte, você também vence.
+You move in turns, one piece at a time.	Os jogadores se alternam, uma peça por vez.
+The pieces	As peças
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Cada peça anda uma casa. As marcas na borda mostram para onde: barra, em linha reta; ponto, na diagonal.
+The basket	A cesta
+What you take goes into your basket and is yours.	O que você captura vai para a sua cesta e passa a ser seu.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	Em vez de mover, você pode colocar uma peça da sua cesta em uma casa vazia, mas não na base rival nem sobre uma casca.
+A honey banana that was taken is a green one again.	Uma banana de mel capturada volta a ser verde.
+Ripening	Amadurecer
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	A banana verde só anda para a frente. Ao chegar à base rival, amadurece e vira banana de mel.
+The honey banana goes every way except diagonally back.	A banana de mel anda para qualquer lado, menos na diagonal para trás.
+Peels	As cascas
+When you move a piece, you can leave a peel where it stood.	Ao mover uma peça, você pode deixar uma casca onde ela estava.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	A peça que pisa em uma casca escorrega mais uma casa na mesma direção e captura a peça rival que estiver ali. Na borda, ou diante de uma peça aliada, fica onde está. A casca sempre some.
+Take a banana, and you have its peel. You can hold two.	Capture uma banana e fique com a casca. Você pode guardar até duas.
+Draws and time	Empates e tempo
+The same position for the third time is a draw, and so are 100 moves each.	É empate se a mesma posição aparecer pela terceira vez, ou após 100 jogadas de cada lado.
+With a time limit, whoever runs out of time loses.	Com limite de tempo, perde quem ficar sem tempo.
+The peel rule can be switched off before a game begins.	A regra das cascas pode ser desligada antes de começar.
+The buttons	Os controles
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Com o dedo: toque em uma peça e depois no destino, ou arraste. Com os botões: o direcional e A.
+Y  Ask for a hint	Y  Pedir uma dica
+L/R  Page by page	L/R  Virar a página
+L  Take a move back	L  Desfazer uma jogada
+Start  Menu	Start  Menu
+In the basket	Na cesta
+Ripe	Madura
+On	Ligados
+Quiet	Baixos
+Off	Desligados
+The handheld's	Como no console
+The language of the app. Until you choose one it's the handheld's.	O idioma do app. Até você escolher um, vale o do console.
+Dark for the evening, light for the day.	Escuro para a noite, claro para o dia.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Cliques nos menus, o som das peças e avisos quando algo acontece.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Uma barra na tela de cima mostra quem está melhor. Sem ela, você precisa descobrir por conta própria.
+You are told when your chief could be taken with the next move.	Você recebe um aviso quando seu chefe pode ser capturado na jogada seguinte.
+Pieces move faster, and the computer doesn't wait before it moves.	As peças andam mais rápido, e o computador não espera antes de jogar.
+New versions, who made the app and what it's made with.	Novas versões, quem fez o app e com o que ele é feito.
+To the first page.	Ir para a tela inicial.
+Language	Idioma
+Colors	Cores
+Light	Claro
+Dark	Escuro
+Sounds	Sons
+Warn of danger	Aviso de perigo
+Fast moves	Jogadas rápidas
+{1} is out	Saiu a versão {1}
+Restart to update	Reinicie para atualizar
+Yellow sits at the bottom and begins, violet at the top.	O Amarelo fica embaixo e começa; o Roxo fica em cima.
+The marks at a piece's edge show where it can go, so both of you can read them.	As marcas na borda das peças mostram para onde elas podem ir, e os dois lados conseguem ler.
+The menu can turn the board around.	No menu dá para girar o tabuleiro.
+Has just learned how the pieces move, and forgets half of it.	Acabou de aprender como as peças andam e já esqueceu metade.
+Loves to lay peels, and often slips on its own.	Adora deixar cascas e vive escorregando nas próprias.
+Sees two moves ahead and punishes carelessness.	Enxerga duas jogadas à frente e castiga descuidos.
+Plans three moves ahead and hardly ever errs.	Planeja três jogadas à frente e quase nunca erra.
+Thinks as far as it can. Beat it if you can!	Pensa até onde consegue. Vença, se for capaz!
+Who do you play?	Contra quem jogar?
+Peel rule	Regra das cascas
+Leave peels behind: whoever steps on one slides on	Deixe cascas para trás: quem pisar em uma escorrega
+No limit	Sem limite
+90 seconds a move	90 segundos por jogada
+30 seconds a move	30 segundos por jogada
+Time	Tempo
+By chance	Por sorteio
+The computer	O computador
+Who begins	Quem começa
+Begin	Começar
+Chief monkey	Macaco-chefe
+Pineapple	Abacaxi
+Coconut	Coco
+Green banana	Banana verde
+Honey banana	Banana de mel
+Banana peel	Casca de banana
+One cell any way	Uma casa para qualquer lado
+One cell straight	Uma casa em linha reta
+One cell diagonally	Uma casa na diagonal
+One cell ahead	Uma casa à frente
+All but diagonally back	Nunca na diagonal para trás
+Step on it and you slide	Pisou, escorregou
+Baby Monkey	Macaco Bebê
+Rascal Monkey	Macaco Sapeca
+Forest Monkey	Macaco da Mata
+Clever Chimp	Macaco Esperto
+Dr. Banana	Dr. Banana
+Violet	Roxo
+Yellow	Amarelo
+The chief was taken	O chefe foi capturado
+The chief held out in the other camp	O chefe resistiu na base rival
+There was no move left	Não havia mais jogadas
+The same position for the third time	A mesma posição pela terceira vez
+100 moves each, and nobody has won	100 jogadas de cada lado e ninguém venceu
+One side gave up	Um dos lados desistiu
+Ended as a draw	Terminou em empate
+The time ran out	O tempo acabou

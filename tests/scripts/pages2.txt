@@ -1,0 +1,98 @@
+# every row of the settings with its explanation, each opponent, the switches of a new game, the records' and the puzzles' corners
+wait 300
+page settings
+wait 150
+press Down
+wait 120
+shot 01-settings-1
+press Right
+wait 120
+shot 01-settings-2
+press Left
+press Down
+wait 120
+shot 01-settings-3
+press Right
+wait 120
+shot 01-settings-4
+press Left
+press Down
+wait 120
+shot 01-settings-5
+press Right
+wait 120
+shot 01-settings-6
+press Left
+press Down
+wait 120
+shot 01-settings-7
+press Right
+wait 120
+shot 01-settings-8
+tap 166 212
+wait 100
+shot 02-sounds-a
+tap 166 212
+wait 100
+shot 02-sounds-b
+tap 166 212
+wait 100
+shot 02-sounds-c
+tap 166 212
+wait 100
+page home
+wait 150
+tap 166 100
+wait 200
+tap 68 110
+wait 120
+shot 03-opponent-1
+tap 192 110
+wait 120
+shot 03-opponent-2
+tap 320 110
+wait 120
+shot 03-opponent-3
+tap 446 110
+wait 120
+shot 03-opponent-4
+tap 572 110
+wait 120
+shot 03-opponent-5
+tap 166 330
+tap 470 330
+wait 120
+shot 04-choices-1
+tap 166 330
+tap 470 330
+wait 120
+shot 04-choices-2
+tap 166 330
+tap 470 330
+wait 120
+shot 04-choices-3
+tap 320 240
+wait 120
+shot 05-no-peels
+tap 320 430
+wait 600
+shot 06-plain-game
+press X
+wait 200
+shot 07-no-peels-toast
+wait 200
+press L
+wait 200
+shot 08-nothing-back
+press Start
+wait 200
+shot 09-menu
+press B
+page puzzles
+wait 200
+press A
+wait 300
+press X
+wait 200
+shot 10-puzzle-peel
+quit

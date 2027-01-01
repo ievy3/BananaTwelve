@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Suomi
+Back	Takaisin
+B  Back	B  Takaisin
+About	Tiedot
+About and updates	Tiedot ja päivitykset
+Made by {1}	Tekijä: {1}
+Made with	Tehty näillä
+The licenses are in {1}	Lisenssit: {1}
+Everything works without Wi-Fi	Kaikki toimii ilman Wi-Fi-yhteyttä
+The app connects to nothing and sends nothing.	Sovellus ei ota yhteyttä mihinkään eikä lähetä mitään.
+The computer plays fair	Tietokone pelaa reilusti
+It knows the same board as you do, and thinks on this handheld alone.	Se näkee saman laudan kuin sinä ja miettii vain tässä laitteessa.
+Your game and your records are kept	Pelisi ja tilastosi säilyvät
+On the card in {1}, also when the app is removed.	Kortilla kansiossa {1}, vaikka sovellus poistettaisiin.
+Look for a new version	Etsi uutta versiota
+Looking for a new version	Etsitään uutta versiota
+This is the newest version	Tämä on uusin versio
+Nothing has been released yet	Mitään ei ole vielä julkaistu
+Download {1}	Lataa {1}
+Downloading {1}	Ladataan {1}
+Restart now	Käynnistä nyt uudelleen
+Try again	Yritä uudelleen
+Updates	Päivitykset
+Not available	Ei saatavilla
+Update by itself	Automaattinen päivitys
+New versions are fetched, and put in at the next start	Uudet versiot ladataan ja asennetaan seuraavassa käynnistyksessä
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB. Asetuksesi, tilastosi ja pelisi säilyvät ennallaan.
+The update is ready and is put in at the next start.	Päivitys on valmis ja asennetaan seuraavassa käynnistyksessä.
+This copy can't update itself. New versions come from where it was installed.	Tämä kopio ei voi päivittää itseään. Uudet versiot saa sieltä, mistä se asennettiin.
+There isn't enough space on the card.	Kortilla ei ole tarpeeksi tilaa.
+The download was damaged. Nothing was changed.	Lataus oli vioittunut. Mitään ei muutettu.
+GitHub can't be reached. Check the Wi-Fi.	GitHubiin ei saada yhteyttä. Tarkista Wi-Fi.
+Version {1} is ready. It's put in at the next start.	Versio {1} on valmis. Se asennetaan seuraavassa käynnistyksessä.
+The update couldn't be downloaded	Päivitystä ei voitu ladata
+Go on	Jatka
+Two players	Kaksinpeli
+Against {1}	Vastassa {1}
+Move {1}	Siirto {1}
+Against the computer	Tietokonetta vastaan
+Five monkeys to beat	Voita viisi apinaa
+On this handheld	Samalla laitteella
+Puzzles	Pulmat
+{1} of {2} solved	{1}/{2} ratkaistu
+How to play	Näin pelataan
+With pictures	Kuvitettu ohje
+Records	Tilastot
+Won and lost	Voitot ja tappiot
+Settings	Asetukset
+Banana Twelve	Banaanitusina
+Twelve cells, four pieces each, and peels to slip on.	Kaksitoista ruutua, neljä nappulaa kummallakin ja liukkaat kuoret.
+Won	Voitot
+Lost	Tappiot
+Drawn	Tasapeli
+In a row	Voittoputki
+F + Start  Quit	F + Start  Lopeta
+This game is without peels	Tässä pelissä ei käytetä kuoria
+No peel in your hand. Take a banana to get one	Sinulla ei ole kuorta. Saat sellaisen lyömällä banaanin
+Thinking	Mietitään
+There is nothing to take back	Ei ole mitään peruttavaa
+Turn the board	Käännä lauta
+Agree on a draw	Sovi tasapelistä
+Give up	Luovuta
+Start again	Aloita alusta
+To the first page	Päävalikkoon
+Play again	Uusi peli
+First page	Päävalikko
+Earlier	Edellinen
+Later	Seuraava
+Leave a peel	Jätä kuori
+Play it	Tee siirto
+Hint	Vihje
+Take back	Peru siirto
+Menu	Valikko
+You win!	Voitit!
+You lost	Hävisit
+{1} wins!	{1} voitti!
+A big mistake	Iso virhe
+A mistake	Virhe
+Move {1} of {2}	Siirto {1}/{2}
+{1} is thinking	{1} miettii
+The chief is in your camp! Take it now	Vastustajan pomo on leirissäsi! Lyö se heti
+The chief is in your camp, and nothing can take it	Vastustajan pomo pääsi leiriisi! Et voi lyödä sitä
+Your chief is in danger!	Pomosi on vaarassa!
+A peel will stay where you leave	Kuori jää lähtöruutuun
+Tap where it should go	Napauta kohderuutua
+{1} to move	{1} siirtää
+Your move	Sinun vuorosi
+Begins	Aloittaja
+Second	Toisena
+{1} won	Voitot: {1}
+The dots show a better move than the one played next	Pisteviiva näyttää paremman siirron kuin se, joka tehtiin
+One move back, the dots show what was better	Palaa yksi siirto taaksepäin: pisteviiva näyttää paremman
+The next move was a good one	Seuraava siirto oli hyvä
+A bar for each move: who stood better. Dots: mistakes	Palkki joka siirrolle: kumpi oli edellä. Täplät: virheet
+Looking at the moves	Tutkitaan siirtoja
+L/R  Through the moves	L/R  Selaa siirtoja
+Who stands better	Kumpi on edellä
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Kun lyöt banaanin, saat sen kuoren. Paina X, sitten siirrä: kuori jää lähtöruutuun, ja sen päälle astuva liukuu
+Take the chief, or bring yours into the other camp	Lyö pomo tai vie omasi vastustajan leiriin
+Last moves	Viime siirrot
+put on {1}	ruutuun {1}
+Win with one move	Voita yhdellä siirrolla
+Win in {1} moves	Voita {1} siirrolla
+Puzzle {1}	Pulma {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Olet alhaalla ja aloitat. Lyö pomo tai vie omasi turvallisesti vastustajan leiriin.
+You	Sinä
+Other side	Vastustaja
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Voitat, kun lyöt pomon tai kun oma pomosi on vastustajan leirissä eikä mikään voi lyödä sitä.
+X  Get a peel ready	X  Ota kuori valmiiksi
+Solved, with a hint	Ratkaistu vihjeen avulla
+Solved!	Ratkaistu!
+Not that one. Try again!	Ei se siirto. Yritä uudelleen!
+One move left	Yksi siirto jäljellä
+{1} moves left	{1} siirtoa jäljellä
+Next puzzle	Seuraava pulma
+Once more	Uudestaan
+All puzzles	Kaikki pulmat
+From the start	Aloita alusta
+Games	Pelit
+Longest row	Pisin putki
+No help	Ilman apua
+The aim	Tavoite
+Take the other side's chief monkey, and you win.	Lyö vastustajan apinapomo, niin voitat.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	Tai vie oma pomosi vastustajan leiriin, laudan vastakkaisen reunan riville. Jos sitä ei voi lyödä heti seuraavalla siirrolla, voitat silloinkin.
+You move in turns, one piece at a time.	Siirrätte vuorotellen, yhtä nappulaa kerrallaan.
+The pieces	Nappulat
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Jokainen nappula liikkuu yhden ruudun. Reunan merkit näyttävät suunnat: viiva suoraan, piste vinosti.
+The basket	Kori
+What you take goes into your basket and is yours.	Lyömäsi nappulat menevät koriisi ja ovat nyt sinun.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	Siirtämisen sijaan voit asettaa korissasi olevan nappulan tyhjään ruutuun, mutta et vastustajan leiriin etkä kuoren päälle.
+A honey banana that was taken is a green one again.	Lyöty hunajabanaani on taas raaka banaani.
+Ripening	Kypsyminen
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	Raaka banaani liikkuu vain eteenpäin. Vastustajan leirissä se kypsyy hunajabanaaniksi.
+The honey banana goes every way except diagonally back.	Hunajabanaani liikkuu joka suuntaan paitsi vinosti taakse.
+Peels	Kuoret
+When you move a piece, you can leave a peel where it stood.	Kun siirrät nappulaa, voit jättää kuoren sen lähtöruutuun.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Kuoren päälle astuva nappula liukuu samaan suuntaan vielä yhden ruudun ja lyö siellä olevan vastustajan nappulan. Laudan reunassa tai oman nappulan edessä se jää paikalleen. Sen jälkeen kuori on poissa.
+Take a banana, and you have its peel. You can hold two.	Kun lyöt banaanin, saat sen kuoren. Sinulla voi olla enintään kaksi kuorta.
+Draws and time	Tasapeli ja aika
+The same position for the third time is a draw, and so are 100 moves each.	Tasapeli tulee, kun sama asema on laudalla kolmatta kertaa tai kumpikin on tehnyt 100 siirtoa.
+With a time limit, whoever runs out of time loses.	Jos aika on rajattu, se häviää, jonka aika loppuu.
+The peel rule can be switched off before a game begins.	Kuorisäännön voi kytkeä pois ennen pelin alkua.
+The buttons	Ohjaus
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Sormella: napauta nappulaa ja sitten kohderuutua, tai vedä nappula sinne. Painikkeilla: ristiohjain ja A.
+Y  Ask for a hint	Y  Näytä vihje
+L/R  Page by page	L/R  Selaa sivuja
+L  Take a move back	L  Peru siirto
+Start  Menu	Start  Valikko
+In the basket	Korissa
+Ripe	Kypsä
+On	Päällä
+Quiet	Vaimea
+Off	Pois
+The handheld's	Laitteen mukaan
+The language of the app. Until you choose one it's the handheld's.	Sovelluksen kieli. Kunnes valitset jonkin, käytössä on laitteen kieli.
+Dark for the evening, light for the day.	Tumma iltaan, vaalea päivään.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Naksahdukset valikoissa, nappuloiden kopahdukset ja merkkiäänet, kun jotain tapahtuu.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Ylänäytön palkki näyttää, kumpi on edellä. Ilman sitä sinun on pääteltävä se itse.
+You are told when your chief could be taken with the next move.	Saat varoituksen, kun pomosi voidaan lyödä seuraavalla siirrolla.
+Pieces move faster, and the computer doesn't wait before it moves.	Nappulat liikkuvat nopeammin, eikä tietokone odota ennen siirtoaan.
+New versions, who made the app and what it's made with.	Uudet versiot sekä tieto siitä, kuka sovelluksen teki ja millä.
+To the first page.	Takaisin päävalikkoon.
+Language	Kieli
+Colors	Värit
+Light	Vaalea
+Dark	Tumma
+Sounds	Äänet
+Warn of danger	Varoita vaarasta
+Fast moves	Nopeat siirrot
+{1} is out	{1} on julkaistu
+Restart to update	Päivitä: käynnistä uudelleen
+Yellow sits at the bottom and begins, violet at the top.	Keltainen on alhaalla ja aloittaa, violetti on ylhäällä.
+The marks at a piece's edge show where it can go, so both of you can read them.	Merkit nappulan reunoilla näyttävät, minne se voi liikkua. Ne näkyvät teille molemmille.
+The menu can turn the board around.	Laudan voi kääntää valikosta.
+Has just learned how the pieces move, and forgets half of it.	Oppi juuri, miten nappulat liikkuvat, ja unohtaa siitä puolet.
+Loves to lay peels, and often slips on its own.	Jättää mielellään kuoria ja liukastuu usein omiinsa.
+Sees two moves ahead and punishes carelessness.	Näkee kaksi siirtoa eteenpäin ja rankaisee huolimattomuudesta.
+Plans three moves ahead and hardly ever errs.	Suunnittelee kolme siirtoa eteenpäin ja erehtyy harvoin.
+Thinks as far as it can. Beat it if you can!	Miettii niin pitkälle kuin pystyy. Voita se, jos osaat!
+Who do you play?	Ketä vastaan pelaat?
+Peel rule	Kuorisääntö
+Leave peels behind: whoever steps on one slides on	Jätä kuoria jälkeesi: päälle astuva liukuu eteenpäin
+No limit	Rajaton
+90 seconds a move	90 sekuntia siirtoon
+30 seconds a move	30 sekuntia siirtoon
+Time	Miettimisaika
+By chance	Arvotaan
+The computer	Tietokone
+Who begins	Aloittaja
+Begin	Aloita
+Chief monkey	Apinapomo
+Pineapple	Ananas
+Coconut	Kookospähkinä
+Green banana	Raaka banaani
+Honey banana	Hunajabanaani
+Banana peel	Banaaninkuori
+One cell any way	Yksi ruutu minne vain
+One cell straight	Yksi ruutu suoraan
+One cell diagonally	Yksi ruutu vinosti
+One cell ahead	Yksi ruutu eteenpäin
+All but diagonally back	Minne vain, ei vinosti taakse
+Step on it and you slide	Päälle astuva liukuu
+Baby Monkey	Apinavauva
+Rascal Monkey	Apinavintiö
+Forest Monkey	Metsäapina
+Clever Chimp	Älysimpanssi
+Dr. Banana	Tri Banaani
+Violet	Violetti
+Yellow	Keltainen
+The chief was taken	Pomo lyötiin
+The chief held out in the other camp	Pomo piti pintansa vastustajan leirissä
+There was no move left	Siirtoja ei ollut jäljellä
+The same position for the third time	Sama asema kolmannen kerran
+100 moves each, and nobody has won	100 siirtoa kummaltakin, eikä kukaan voittanut
+One side gave up	Peli päättyi luovutukseen
+Ended as a draw	Päätettiin tasapeliin
+The time ran out	Aika loppui

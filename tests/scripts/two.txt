@@ -1,0 +1,59 @@
+# two players by finger: a peel laid, a slip, a piece put down, a chief in danger, the menu, given up, the review
+wait 400
+page home
+wait 200
+tap 474 100
+wait 250
+tap 320 430
+wait 400
+shot 01-begins
+tap 184 298
+wait 150
+shot 02-picked
+tap 184 182
+wait 700
+shot 03-taken
+tap 184 66
+tap 184 182
+wait 700
+tap 434 230
+wait 100
+shot 04-peel-ready
+tap 300 414
+tap 300 298
+wait 700
+shot 05-peel-laid
+tap 586 48
+wait 150
+shot 06-basket
+tap 68 182
+wait 700
+down 184 414
+move 190 380
+move 190 320
+wait 150
+shot 07-drag
+up 190 320
+wait 700
+shot 08-after
+press Start
+wait 200
+shot 09-menu
+press B
+wait 150
+press Up
+press Left
+wait 100
+shot 10-cursor
+press Start
+press Down
+press Down
+press Down
+press A
+wait 1500
+shot 11-over
+press L
+press L
+wait 200
+shot 12-review
+quit

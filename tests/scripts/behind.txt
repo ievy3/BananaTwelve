@@ -1,0 +1,14 @@
+# the menu opened while a piece moves: the time stands still behind it
+wait 400
+tap 320 50
+wait 500
+press Y
+wait 1500
+press Y
+press Start
+wait 33000
+shot 01-menu
+press B
+wait 300
+shot 02-closed
+quit

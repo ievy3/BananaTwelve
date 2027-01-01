@@ -1,0 +1,16 @@
+# the light colors
+wait 400
+shot 01-home
+tap 320 50
+wait 1600
+shot 06-light
+press Start
+wait 200
+shot 07-menu
+page rules
+wait 200
+shot 08-rules
+page settings
+wait 200
+shot 09-settings
+quit

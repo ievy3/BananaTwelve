@@ -1,0 +1,9 @@
+# the time runs out
+wait 300
+tap 320 50
+wait 31500
+shot 01-late
+press L
+wait 2500
+shot 02-back
+quit

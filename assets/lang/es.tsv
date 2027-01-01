@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Español
+Back	Volver
+B  Back	B  Volver
+About	Info
+About and updates	Info y actualizaciones
+Made by {1}	Creado por {1}
+Made with	Hecho con
+The licenses are in {1}	Las licencias están en {1}
+Everything works without Wi-Fi	Todo funciona sin Wi-Fi
+The app connects to nothing and sends nothing.	La app no se conecta a nada ni envía nada.
+The computer plays fair	La máquina juega limpio
+It knows the same board as you do, and thinks on this handheld alone.	Ve el mismo tablero que tú y lo calcula todo en esta consola.
+Your game and your records are kept	Tu partida y tus estadísticas se guardan
+On the card in {1}, also when the app is removed.	En la tarjeta, en {1}, aunque borres la app.
+Look for a new version	Buscar una versión nueva
+Looking for a new version	Buscando una versión nueva
+This is the newest version	Esta es la versión más reciente
+Nothing has been released yet	Todavía no se ha publicado nada
+Download {1}	Descargar {1}
+Downloading {1}	Descargando {1}
+Restart now	Reiniciar ahora
+Try again	Reintentar
+Updates	Actualizaciones
+Not available	No disponibles
+Update by itself	Actualización automática
+New versions are fetched, and put in at the next start	Descarga las versiones nuevas y las instala al reabrir la app
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB. Tus ajustes, tus estadísticas y tu partida se quedan como están.
+The update is ready and is put in at the next start.	Actualización lista. Se instalará al volver a abrir la app.
+This copy can't update itself. New versions come from where it was installed.	Esta copia no puede actualizarse sola. Busca las versiones nuevas donde la instalaste.
+There isn't enough space on the card.	No hay espacio suficiente en la tarjeta.
+The download was damaged. Nothing was changed.	La descarga llegó dañada. No se ha cambiado nada.
+GitHub can't be reached. Check the Wi-Fi.	No se puede conectar con GitHub. Revisa el Wi-Fi.
+Version {1} is ready. It's put in at the next start.	Versión {1} lista. Se instalará al volver a abrir la app.
+The update couldn't be downloaded	No se pudo descargar la actualización
+Go on	Continuar
+Two players	Dos jugadores
+Against {1}	Contra {1}
+Move {1}	Jugada {1}
+Against the computer	Contra la máquina
+Five monkeys to beat	Vence a cinco monos
+On this handheld	En esta consola
+Puzzles	Retos
+{1} of {2} solved	{1} de {2} resueltos
+How to play	Cómo jugar
+With pictures	Con dibujos
+Records	Estadísticas
+Won and lost	Ganadas y perdidas
+Settings	Ajustes
+Banana Twelve	Plátano Doce
+Twelve cells, four pieces each, and peels to slip on.	Doce casillas, cuatro piezas por bando y cáscaras resbaladizas.
+Won	Ganadas
+Lost	Perdidas
+Drawn	Empate
+In a row	Racha
+F + Start  Quit	F + Start  Salir
+This game is without peels	Esta partida es sin cáscaras
+No peel in your hand. Take a banana to get one	No tienes cáscaras. Captura un plátano para conseguir una
+Thinking	Pensando
+There is nothing to take back	No hay nada que deshacer
+Turn the board	Girar el tablero
+Agree on a draw	Acordar empate
+Give up	Rendirse
+Start again	Empezar de nuevo
+To the first page	Pantalla de inicio
+Play again	Otra partida
+First page	Inicio
+Earlier	Anterior
+Later	Siguiente
+Leave a peel	Dejar cáscara
+Play it	Jugar así
+Hint	Pista
+Take back	Deshacer
+Menu	Menú
+You win!	¡Has ganado!
+You lost	Has perdido
+{1} wins!	¡Gana {1}!
+A big mistake	Un error grave
+A mistake	Un error
+Move {1} of {2}	Jugada {1} de {2}
+{1} is thinking	{1} está pensando
+The chief is in your camp! Take it now	¡El jefe rival está en tu base! Captúralo ya
+The chief is in your camp, and nothing can take it	El jefe rival está en tu base y nada puede capturarlo
+Your chief is in danger!	¡Tu jefe está en peligro!
+A peel will stay where you leave	Dejarás una cáscara atrás
+Tap where it should go	Toca la casilla de destino
+{1} to move	Turno de {1}
+Your move	Tu turno
+Begins	Primer turno
+Second	Segundo turno
+{1} won	Ganadas: {1}
+The dots show a better move than the one played next	Los puntos muestran una jugada mejor que la que siguió
+One move back, the dots show what was better	Retrocede una jugada: los puntos muestran qué era mejor
+The next move was a good one	La jugada siguiente fue buena
+A bar for each move: who stood better. Dots: mistakes	Cada barra es una jugada: quién iba ganando. Puntos: errores
+Looking at the moves	Analizando las jugadas
+L/R  Through the moves	L/R  Recorrer las jugadas
+Who stands better	Quién va ganando
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Captura un plátano y tendrás su cáscara. Pulsa X, mueve y la dejas atrás: quien la pise resbala
+Take the chief, or bring yours into the other camp	Captura al jefe rival o lleva el tuyo a la base rival
+Last moves	Últimas jugadas
+put on {1}	puesta en {1}
+Win with one move	Gana en una jugada
+Win in {1} moves	Gana en {1} jugadas
+Puzzle {1}	Reto {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Juegas abajo y empiezas tú. Captura al jefe rival o lleva el tuyo a salvo a la base rival.
+You	Tú
+Other side	Rival
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Ganas si capturas al jefe rival, o si el tuyo llega a la base rival y nada puede capturarlo.
+X  Get a peel ready	X  Preparar una cáscara
+Solved, with a hint	Resuelto, con una pista
+Solved!	¡Resuelto!
+Not that one. Try again!	Esa no es. ¡Prueba otra vez!
+One move left	Queda una jugada
+{1} moves left	Quedan {1} jugadas
+Next puzzle	Siguiente reto
+Once more	Repetir
+All puzzles	Ver todos
+From the start	Desde cero
+Games	Partidas
+Longest row	Mejor racha
+No help	Sin ayuda
+The aim	El objetivo
+Take the other side's chief monkey, and you win.	Captura al mono jefe del rival y ganas.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	O lleva a tu jefe a la base rival, la fila del otro extremo. Si no pueden capturarlo en la jugada siguiente, también ganas.
+You move in turns, one piece at a time.	Se juega por turnos, una pieza cada vez.
+The pieces	Las piezas
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Cada pieza se mueve una casilla. Las marcas del borde indican hacia dónde: barra, en recto; punto, en diagonal.
+The basket	La cesta
+What you take goes into your basket and is yours.	Lo que capturas va a tu cesta y pasa a ser tuyo.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	En vez de mover, puedes poner una pieza de tu cesta en una casilla vacía, pero no en la base rival ni sobre una cáscara.
+A honey banana that was taken is a green one again.	Un plátano miel capturado vuelve a ser verde.
+Ripening	Madurar
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	El plátano verde solo va hacia adelante. Al llegar a la base rival, madura: ya es un plátano miel.
+The honey banana goes every way except diagonally back.	El plátano miel va a cualquier lado, menos en diagonal hacia atrás.
+Peels	Las cáscaras
+When you move a piece, you can leave a peel where it stood.	Al mover una pieza, puedes dejar una cáscara donde estaba.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	La pieza que pisa una cáscara resbala una casilla más en la misma dirección y captura la pieza rival que haya allí. En el borde, o ante una pieza de su bando, se queda donde está. La cáscara desaparece siempre.
+Take a banana, and you have its peel. You can hold two.	Captura un plátano y tendrás su cáscara. Puedes guardar hasta dos.
+Draws and time	Empates y tiempo
+The same position for the third time is a draw, and so are 100 moves each.	Es empate si la misma posición sale por tercera vez, o tras 100 jugadas por bando.
+With a time limit, whoever runs out of time loses.	Con límite de tiempo, pierde quien lo agote.
+The peel rule can be switched off before a game begins.	La regla de las cáscaras se puede desactivar antes de empezar.
+The buttons	Los controles
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Con el dedo: toca una pieza y luego su destino, o arrástrala. Con los botones: la cruceta y A.
+Y  Ask for a hint	Y  Pedir una pista
+L/R  Page by page	L/R  Pasar página
+L  Take a move back	L  Deshacer una jugada
+Start  Menu	Start  Menú
+In the basket	En la cesta
+Ripe	Maduro
+On	Activados
+Quiet	Suaves
+Off	Desactivados
+The handheld's	Como la consola
+The language of the app. Until you choose one it's the handheld's.	El idioma de la app. Hasta que elijas uno, es el de la consola.
+Dark for the evening, light for the day.	Oscuro para la noche, claro para el día.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Clics en los menús, el golpe de las piezas y avisos cuando pasa algo.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Una barra en la pantalla de arriba muestra quién va ganando. Sin ella, tendrás que averiguarlo tú.
+You are told when your chief could be taken with the next move.	Te avisa cuando pueden capturar a tu jefe en la jugada siguiente.
+Pieces move faster, and the computer doesn't wait before it moves.	Las piezas se mueven más rápido y la máquina no espera antes de mover.
+New versions, who made the app and what it's made with.	Versiones nuevas, quién hizo la app y con qué está hecha.
+To the first page.	Ir a la pantalla de inicio.
+Language	Idioma
+Colors	Colores
+Light	Claro
+Dark	Oscuro
+Sounds	Sonidos
+Warn of danger	Aviso de peligro
+Fast moves	Jugadas rápidas
+{1} is out	Ya salió la versión {1}
+Restart to update	Reinicia para actualizar
+Yellow sits at the bottom and begins, violet at the top.	Amarillo juega abajo y empieza; Violeta juega arriba.
+The marks at a piece's edge show where it can go, so both of you can read them.	Las marcas del borde de cada pieza indican adónde puede ir, y se entienden desde ambos lados.
+The menu can turn the board around.	En el menú puedes girar el tablero.
+Has just learned how the pieces move, and forgets half of it.	Acaba de aprender cómo se mueven las piezas y olvida la mitad.
+Loves to lay peels, and often slips on its own.	Adora dejar cáscaras y a menudo resbala con las suyas.
+Sees two moves ahead and punishes carelessness.	Ve dos jugadas por delante y castiga los descuidos.
+Plans three moves ahead and hardly ever errs.	Planea tres jugadas por delante y casi nunca falla.
+Thinks as far as it can. Beat it if you can!	Piensa hasta donde puede. ¡Gánale si puedes!
+Who do you play?	¿Contra quién juegas?
+Peel rule	Regla de las cáscaras
+Leave peels behind: whoever steps on one slides on	Deja cáscaras al moverte: quien pise una resbala
+No limit	Sin límite
+90 seconds a move	90 segundos por jugada
+30 seconds a move	30 segundos por jugada
+Time	Tiempo
+By chance	Al azar
+The computer	La máquina
+Who begins	Quién empieza
+Begin	Empezar
+Chief monkey	Mono jefe
+Pineapple	Piña
+Coconut	Coco
+Green banana	Plátano verde
+Honey banana	Plátano miel
+Banana peel	Cáscara de plátano
+One cell any way	Una casilla a cualquier lado
+One cell straight	Una casilla en recto
+One cell diagonally	Una casilla en diagonal
+One cell ahead	Una casilla adelante
+All but diagonally back	Todo menos atrás en diagonal
+Step on it and you slide	Si la pisas, resbalas
+Baby Monkey	Mono Bebé
+Rascal Monkey	Mono Travieso
+Forest Monkey	Mono Silvestre
+Clever Chimp	Mono Sabio
+Dr. Banana	Dr. Plátano
+Violet	Violeta
+Yellow	Amarillo
+The chief was taken	El jefe fue capturado
+The chief held out in the other camp	El jefe aguantó en la base rival
+There was no move left	No quedaban jugadas
+The same position for the third time	La misma posición por tercera vez
+100 moves each, and nobody has won	100 jugadas por bando y nadie ha ganado
+One side gave up	Un bando se rindió
+Ended as a draw	Terminó en empate
+The time ran out	Se acabó el tiempo

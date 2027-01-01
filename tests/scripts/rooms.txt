@@ -1,0 +1,79 @@
+# lines that come up too seldom to be met by the other scripts: has each one room in its place? (size, width, lines, bold; main.cpp)
+wait 200
+room 21 524 1 1 Look for a new version
+room 21 524 1 1 Looking for a new version
+room 21 524 1 1 This is the newest version
+room 21 524 1 1 Nothing has been released yet
+room 21 524 1 1 Download {1}
+room 21 524 1 1 Downloading {1}
+room 21 524 1 1 Restart now
+room 21 524 1 1 Try again
+room 17 560 3 0 The download was damaged. Nothing was changed.
+room 17 560 3 0 There isn't enough space on the card.
+room 17 560 3 0 GitHub can't be reached. Check the Wi-Fi.
+room 17 560 3 0 The update is ready and is put in at the next start.
+room 17 560 3 0 {1} MB. Your settings, your records and your game stay as they are. / 17
+room 19 506 1 1 Everything works without Wi-Fi
+room 19 506 1 1 The computer plays fair
+room 19 506 1 1 Your game and your records are kept
+room 16 500 2 0 The app connects to nothing and sends nothing.
+room 16 500 2 0 It knows the same board as you do, and thinks on this handheld alone.
+room 16 500 2 0 On the card in {1}, also when the app is removed. / home/.config/bananatwelve
+room 17 530 3 0 Version {1} is ready. It's put in at the next start.
+room 17 530 3 0 The update couldn't be downloaded
+room 16 216 1 0 {1} is out
+room 16 216 1 0 Restart to update
+room 16 214 1 0 Light
+room 16 214 1 0 Dark
+room 17 440 4 0 Dark for the evening, light for the day.
+room 19 252 2 1 A mistake
+room 28 600 1 1 A mistake
+room 19 252 2 1 A big mistake
+room 28 600 1 1 A big mistake
+room 19 252 2 1 The chief is in your camp! Take it now
+room 28 600 1 1 The chief is in your camp! Take it now
+room 19 252 2 1 The chief is in your camp, and nothing can take it
+room 28 600 1 1 The chief is in your camp, and nothing can take it
+room 19 252 2 1 Your chief is in danger!
+room 28 600 1 1 Your chief is in danger!
+room 19 252 2 1 Solved!
+room 28 600 1 1 Solved!
+room 19 252 2 1 Solved, with a hint
+room 28 600 1 1 Solved, with a hint
+room 19 252 2 1 Not that one. Try again!
+room 28 600 1 1 Not that one. Try again!
+room 19 252 2 1 You win!
+room 28 600 1 1 You win!
+room 19 252 2 1 You lost
+room 28 600 1 1 You lost
+room 19 252 2 1 Drawn
+room 28 600 1 1 Drawn
+room 17 252 2 0 {1} is thinking / Baby Monkey
+room 19 252 2 1 {1} wins! / Baby Monkey
+room 23 500 1 1 Against {1} / Baby Monkey
+room 17 252 2 0 {1} is thinking / Rascal Monkey
+room 19 252 2 1 {1} wins! / Rascal Monkey
+room 23 500 1 1 Against {1} / Rascal Monkey
+room 17 252 2 0 {1} is thinking / Forest Monkey
+room 19 252 2 1 {1} wins! / Forest Monkey
+room 23 500 1 1 Against {1} / Forest Monkey
+room 17 252 2 0 {1} is thinking / Clever Chimp
+room 19 252 2 1 {1} wins! / Clever Chimp
+room 23 500 1 1 Against {1} / Clever Chimp
+room 17 252 2 0 {1} is thinking / Dr. Banana
+room 19 252 2 1 {1} wins! / Dr. Banana
+room 23 500 1 1 Against {1} / Dr. Banana
+room 19 252 2 1 {1} wins! / Yellow
+room 17 252 2 0 {1} to move / Yellow
+room 19 252 2 1 {1} wins! / Violet
+room 17 252 2 0 {1} to move / Violet
+room 17 600 1 0 The chief was taken
+room 17 600 1 0 The chief held out in the other camp
+room 17 600 1 0 There was no move left
+room 17 600 1 0 The same position for the third time
+room 17 600 1 0 100 moves each, and nobody has won
+room 17 600 1 0 One side gave up
+room 17 600 1 0 Ended as a draw
+room 17 600 1 0 The time ran out
+room 21 330 1 1 Menu
+quit

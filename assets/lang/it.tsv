@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Italiano
+Back	Indietro
+B  Back	B  Indietro
+About	Info
+About and updates	Info e aggiornamenti
+Made by {1}	Creata da {1}
+Made with	Realizzata con
+The licenses are in {1}	Le licenze sono in {1}
+Everything works without Wi-Fi	Funziona tutto senza Wi-Fi
+The app connects to nothing and sends nothing.	L'app non si collega a nulla e non invia nulla.
+The computer plays fair	Il computer non bara
+It knows the same board as you do, and thinks on this handheld alone.	Vede lo stesso tabellone che vedi tu e calcola tutto su questa console.
+Your game and your records are kept	Partita e statistiche restano salvate
+On the card in {1}, also when the app is removed.	Sulla scheda, in {1}, anche se rimuovi l'app.
+Look for a new version	Cerca una nuova versione
+Looking for a new version	Ricerca di una nuova versione
+This is the newest version	Questa è la versione più recente
+Nothing has been released yet	Non è ancora uscita nessuna versione
+Download {1}	Scarica {1}
+Downloading {1}	Download di {1}
+Restart now	Riavvia ora
+Try again	Riprova
+Updates	Aggiornamenti
+Not available	Non disponibili
+Update by itself	Aggiornamento automatico
+New versions are fetched, and put in at the next start	Scarica le nuove versioni e le installa al prossimo avvio
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB. Impostazioni, statistiche e partita restano come sono.
+The update is ready and is put in at the next start.	L'aggiornamento è pronto e sarà installato al prossimo avvio.
+This copy can't update itself. New versions come from where it was installed.	Questa copia non può aggiornarsi da sola. Trovi le nuove versioni dove l'hai installata.
+There isn't enough space on the card.	Non c'è abbastanza spazio sulla scheda.
+The download was damaged. Nothing was changed.	Il file scaricato era danneggiato. Non è cambiato nulla.
+GitHub can't be reached. Check the Wi-Fi.	GitHub non è raggiungibile. Controlla il Wi-Fi.
+Version {1} is ready. It's put in at the next start.	La versione {1} è pronta. Sarà installata al prossimo avvio.
+The update couldn't be downloaded	Impossibile scaricare l'aggiornamento
+Go on	Continua
+Two players	Due giocatori
+Against {1}	Contro {1}
+Move {1}	Mossa {1}
+Against the computer	Contro il computer
+Five monkeys to beat	Batti cinque scimmie
+On this handheld	Su questa console
+Puzzles	Rompicapo
+{1} of {2} solved	{1} su {2} risolti
+How to play	Come si gioca
+With pictures	Con le figure
+Records	Statistiche
+Won and lost	Vinte e perse
+Settings	Impostazioni
+Banana Twelve	Banana Dodici
+Twelve cells, four pieces each, and peels to slip on.	Dodici caselle, quattro pezzi a testa e bucce su cui scivolare.
+Won	Vinte
+Lost	Perse
+Drawn	Pari
+In a row	Serie attuale
+F + Start  Quit	F + Start  Esci
+This game is without peels	Questa partita è senza bucce
+No peel in your hand. Take a banana to get one	Non hai bucce. Cattura una banana per averne una
+Thinking	Sto pensando
+There is nothing to take back	Non c'è nulla da annullare
+Turn the board	Gira il tabellone
+Agree on a draw	Chiudi in parità
+Give up	Arrenditi
+Start again	Ricomincia
+To the first page	Schermata iniziale
+Play again	Gioca ancora
+First page	Home
+Earlier	Precedente
+Later	Successiva
+Leave a peel	Lascia buccia
+Play it	Giocala
+Hint	Aiuto
+Take back	Annulla mossa
+Menu	Menu
+You win!	Hai vinto!
+You lost	Hai perso
+{1} wins!	Vince il {1}!
+A big mistake	Un grave errore
+A mistake	Un errore
+Move {1} of {2}	Mossa {1} di {2}
+{1} is thinking	{1} sta pensando
+The chief is in your camp! Take it now	Il capo rivale è nella tua base! Catturalo ora
+The chief is in your camp, and nothing can take it	Il capo rivale è nella tua base: nulla può catturarlo
+Your chief is in danger!	Il tuo capo è in pericolo!
+A peel will stay where you leave	Muovi e lasci una buccia
+Tap where it should go	Tocca la casella d'arrivo
+{1} to move	Muove il {1}
+Your move	Tocca a te
+Begins	Prima mossa
+Second	Seconda mossa
+{1} won	Vinte: {1}
+The dots show a better move than the one played next	I punti mostrano una mossa migliore di quella giocata dopo
+One move back, the dots show what was better	Torna indietro di una mossa: i punti mostrano la migliore
+The next move was a good one	La mossa successiva era buona
+A bar for each move: who stood better. Dots: mistakes	Ogni barra è una mossa: chi era in vantaggio. Punti: errori
+Looking at the moves	Analisi delle mosse
+L/R  Through the moves	L/R  Scorri le mosse
+Who stands better	Chi è in vantaggio
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	Cattura una banana e avrai la sua buccia. Premi X, muovi e la lasci indietro: chi la calpesta scivola
+Take the chief, or bring yours into the other camp	Cattura il capo rivale o porta il tuo nella base rivale
+Last moves	Ultime mosse
+put on {1}	messo in {1}
+Win with one move	Vinci in una mossa
+Win in {1} moves	Vinci in {1} mosse
+Puzzle {1}	Rompicapo {1}
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	Sei in basso e la prima mossa è tua. Cattura il capo rivale o porta il tuo al sicuro nella base rivale.
+You	Tu
+Other side	Rivale
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	Vinci se catturi il capo rivale, o se il tuo è nella base rivale e nulla può catturarlo.
+X  Get a peel ready	X  Prepara una buccia
+Solved, with a hint	Risolto, con un aiuto
+Solved!	Risolto!
+Not that one. Try again!	Non è quella. Riprova!
+One move left	Manca una mossa
+{1} moves left	Mancano {1} mosse
+Next puzzle	Prossimo rompicapo
+Once more	Ripeti
+All puzzles	Vedi tutti
+From the start	Da capo
+Games	Partite
+Longest row	Miglior serie
+No help	Senza aiuto
+The aim	Lo scopo
+Take the other side's chief monkey, and you win.	Cattura il capo scimmia rivale e vinci.
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	Oppure porta il tuo capo nella base rivale, la riga all'estremità opposta. Se non può essere catturato alla mossa successiva, vinci anche così.
+You move in turns, one piece at a time.	Si muove a turno, un pezzo alla volta.
+The pieces	I pezzi
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	Ogni pezzo si muove di una casella. I segni sul bordo indicano dove: barra, in linea retta; punto, in diagonale.
+The basket	Il cesto
+What you take goes into your basket and is yours.	Ciò che catturi finisce nel tuo cesto e diventa tuo.
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	Invece di muovere, puoi mettere un pezzo del tuo cesto su una casella vuota, ma non nella base rivale né su una buccia.
+A honey banana that was taken is a green one again.	Una banana miele catturata torna verde.
+Ripening	Maturazione
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	La banana verde va solo avanti. Quando arriva nella base rivale, matura e diventa una banana miele.
+The honey banana goes every way except diagonally back.	La banana miele va in ogni direzione, tranne indietro in diagonale.
+Peels	Le bucce
+When you move a piece, you can leave a peel where it stood.	Quando muovi un pezzo, puoi lasciare una buccia dov'era.
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Il pezzo che calpesta una buccia scivola di un'altra casella nella stessa direzione e cattura il pezzo rivale che trova lì. Al bordo, o davanti a un pezzo alleato, resta dov'è. La buccia sparisce sempre.
+Take a banana, and you have its peel. You can hold two.	Cattura una banana e avrai la sua buccia. Puoi tenerne due.
+Draws and time	Pareggi e tempo
+The same position for the third time is a draw, and so are 100 moves each.	È pari se la stessa posizione compare per la terza volta, o dopo 100 mosse a testa.
+With a time limit, whoever runs out of time loses.	Con un limite di tempo, perde chi lo esaurisce.
+The peel rule can be switched off before a game begins.	La regola delle bucce si può disattivare prima di iniziare.
+The buttons	I comandi
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Con il dito: tocca un pezzo e poi la casella d'arrivo, o trascinalo. Con i tasti: croce direzionale e A.
+Y  Ask for a hint	Y  Chiedi un aiuto
+L/R  Page by page	L/R  Sfoglia le pagine
+L  Take a move back	L  Annulla una mossa
+Start  Menu	Start  Menu
+In the basket	Nel cesto
+Ripe	Matura
+On	Attivi
+Quiet	Bassi
+Off	Disattivati
+The handheld's	Come la console
+The language of the app. Until you choose one it's the handheld's.	La lingua dell'app. Finché non ne scegli una, è quella della console.
+Dark for the evening, light for the day.	Scuro per la sera, chiaro per il giorno.
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	Ticchettii nei menu, il colpo dei pezzi e suoni quando succede qualcosa.
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	Una barra sullo schermo in alto mostra chi è in vantaggio. Senza, devi capirlo da te.
+You are told when your chief could be taken with the next move.	Ti avvisa quando il tuo capo può essere catturato alla mossa successiva.
+Pieces move faster, and the computer doesn't wait before it moves.	I pezzi si muovono più in fretta e il computer non aspetta prima di muovere.
+New versions, who made the app and what it's made with.	Le nuove versioni, chi ha creato l'app e con che cosa è fatta.
+To the first page.	Vai alla schermata iniziale.
+Language	Lingua
+Colors	Tema
+Light	Chiaro
+Dark	Scuro
+Sounds	Suoni
+Warn of danger	Avviso di pericolo
+Fast moves	Mosse veloci
+{1} is out	È uscita la {1}
+Restart to update	Riavvia per aggiornare
+Yellow sits at the bottom and begins, violet at the top.	Il Giallo sta in basso e inizia, il Viola sta in alto.
+The marks at a piece's edge show where it can go, so both of you can read them.	I segni sul bordo dei pezzi indicano dove possono andare e si leggono da entrambi i lati.
+The menu can turn the board around.	Dal menu puoi girare il tabellone.
+Has just learned how the pieces move, and forgets half of it.	Ha appena imparato come si muovono i pezzi, e ne scorda metà.
+Loves to lay peels, and often slips on its own.	Adora lasciare bucce, e spesso scivola sulle sue.
+Sees two moves ahead and punishes carelessness.	Vede due mosse avanti e punisce le distrazioni.
+Plans three moves ahead and hardly ever errs.	Pianifica tre mosse avanti e non sbaglia quasi mai.
+Thinks as far as it can. Beat it if you can!	Pensa fin dove può arrivare. Battilo, se ci riesci!
+Who do you play?	Contro chi giochi?
+Peel rule	Regola delle bucce
+Leave peels behind: whoever steps on one slides on	Lascia bucce dietro di te: chi ne calpesta una scivola
+No limit	Senza limite
+90 seconds a move	90 secondi a mossa
+30 seconds a move	30 secondi a mossa
+Time	Tempo
+By chance	A sorte
+The computer	Il computer
+Who begins	Chi inizia
+Begin	Inizia
+Chief monkey	Capo scimmia
+Pineapple	Ananas
+Coconut	Cocco
+Green banana	Banana verde
+Honey banana	Banana miele
+Banana peel	Buccia di banana
+One cell any way	Una casella in ogni direzione
+One cell straight	Una casella in linea retta
+One cell diagonally	Una casella in diagonale
+One cell ahead	Una casella avanti
+All but diagonally back	Mai indietro in diagonale
+Step on it and you slide	Se la calpesti, scivoli
+Baby Monkey	Scimmietta
+Rascal Monkey	Scimmia Birba
+Forest Monkey	Scimmia Liana
+Clever Chimp	Scimmia Saggia
+Dr. Banana	Dottor Banana
+Violet	Viola
+Yellow	Giallo
+The chief was taken	Il capo è stato catturato
+The chief held out in the other camp	Il capo ha resistito nella base rivale
+There was no move left	Non restavano mosse
+The same position for the third time	La stessa posizione per la terza volta
+100 moves each, and nobody has won	100 mosse a testa e nessuno ha vinto
+One side gave up	Un giocatore si è arreso
+Ended as a draw	Finita in parità
+The time ran out	Il tempo è scaduto

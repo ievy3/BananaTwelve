@@ -1,0 +1,218 @@
+# The app's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = 繁體中文
+Back	返回
+B  Back	B  返回
+About	關於
+About and updates	關於與更新
+Made by {1}	製作：{1}
+Made with	使用的元件
+The licenses are in {1}	授權條款在 {1} 中
+Everything works without Wi-Fi	沒有 Wi-Fi 也能玩全部內容
+The app connects to nothing and sends nothing.	應用程式不會連線，也不會傳送任何資料。
+The computer plays fair	電腦不會作弊
+It knows the same board as you do, and thinks on this handheld alone.	它看到的棋盤跟你一模一樣，而且只在這台掌機上思考。
+Your game and your records are kept	對局和戰績都會保留
+On the card in {1}, also when the app is removed.	存在記憶卡的 {1} 中，刪除應用程式後也還在。
+Look for a new version	檢查新版本
+Looking for a new version	正在檢查新版本
+This is the newest version	已是最新版本
+Nothing has been released yet	還沒有發布任何版本
+Download {1}	下載 {1}
+Downloading {1}	正在下載 {1}
+Restart now	立即重啟應用程式
+Try again	重試
+Updates	更新
+Not available	無法使用
+Update by itself	自動更新
+New versions are fetched, and put in at the next start	自動下載新版本，下次啟動時安裝
+{1} MB. Your settings, your records and your game stay as they are.	{1} MB。設定、戰績和對局都會保留。
+The update is ready and is put in at the next start.	更新已準備好，下次啟動時安裝。
+This copy can't update itself. New versions come from where it was installed.	這個版本無法自行更新。請從安裝來源取得新版本。
+There isn't enough space on the card.	記憶卡空間不足。
+The download was damaged. Nothing was changed.	下載的檔案已損壞。沒有做任何變更。
+GitHub can't be reached. Check the Wi-Fi.	無法連上 GitHub。請檢查 Wi-Fi。
+Version {1} is ready. It's put in at the next start.	版本 {1} 已準備好，下次啟動時安裝。
+The update couldn't be downloaded	無法下載更新
+Go on	繼續
+Two players	雙人對局
+Against {1}	對戰{1}
+Move {1}	第 {1} 步
+Against the computer	與電腦對局
+Five monkeys to beat	五隻猴子等你來挑戰
+On this handheld	共用一台掌機
+Puzzles	謎題
+{1} of {2} solved	已解開 {1} / {2}
+How to play	玩法說明
+With pictures	看圖就懂
+Records	戰績
+Won and lost	勝敗紀錄
+Settings	設定
+Banana Twelve	香蕉十二格
+Twelve cells, four pieces each, and peels to slip on.	十二格棋盤，雙方各四枚棋子，還有一踩就滑的香蕉皮。
+Won	勝場
+Lost	敗場
+Drawn	和局
+In a row	連勝
+F + Start  Quit	F + Start  退出
+This game is without peels	這一局沒有開啟香蕉皮規則
+No peel in your hand. Take a banana to get one	你手上沒有香蕉皮，吃掉香蕉就能拿到一片
+Thinking	正在思考
+There is nothing to take back	現在還不能悔棋
+Turn the board	翻轉棋盤
+Agree on a draw	雙方同意和局
+Give up	認輸
+Start again	重新開始
+To the first page	回到首頁
+Play again	再來一局
+First page	首頁
+Earlier	上一步
+Later	下一步
+Leave a peel	留下香蕉皮
+Play it	就走這步
+Hint	提示
+Take back	悔棋
+Menu	選單
+You win!	你贏了！
+You lost	你輸了
+{1} wins!	{1}獲勝！
+A big mistake	大失誤
+A mistake	失誤
+Move {1} of {2}	第 {1} 步，共 {2} 步
+{1} is thinking	{1}正在思考
+The chief is in your camp! Take it now	對方猴王闖進你的陣地！快把牠吃掉！
+The chief is in your camp, and nothing can take it	對方猴王闖進你的陣地，已經吃不到牠了
+Your chief is in danger!	你的猴王有危險！
+A peel will stay where you leave	原本的格子會留下香蕉皮
+Tap where it should go	點一下要去的格子
+{1} to move	輪到{1}
+Your move	輪到你了
+Begins	先手
+Second	後手
+{1} won	{1} 勝
+The dots show a better move than the one played next	圓點標出的走法，比接下來實際走的那步更好
+One move back, the dots show what was better	退回一步，圓點會標出更好的走法
+The next move was a good one	下一步走得很好
+A bar for each move: who stood better. Dots: mistakes	每根長條代表一步，顯示當時誰比較有利；圓點表示失誤
+Looking at the moves	正在分析每一步
+L/R  Through the moves	L/R  逐步檢視
+Who stands better	誰比較有利
+Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides	吃掉香蕉就能拿到香蕉皮。先按 X 再走棋，香蕉皮就會留在原本的格子，誰踩到就多滑一格。
+Take the chief, or bring yours into the other camp	吃掉對方猴王，或把你的猴王送進對方陣地
+Last moves	最近幾步
+put on {1}	放到 {1}
+Win with one move	一步獲勝
+Win in {1} moves	{1} 步內獲勝
+Puzzle {1}	第 {1} 題
+You sit at the bottom and move first. Take the chief, or bring yours safely into the other camp.	你在下方，先走。吃掉對方猴王，或把你的猴王安全送進對方陣地。
+You	你
+Other side	對方
+A win is the chief taken, or your own chief in the other camp where nothing can take it.	吃掉對方猴王，或讓你的猴王進入對方陣地而且不會被吃掉，就算獲勝。
+X  Get a peel ready	X  準備香蕉皮
+Solved, with a hint	靠提示解開了
+Solved!	解開了！
+Not that one. Try again!	不是這一步，再試試看！
+One move left	還剩一步
+{1} moves left	還剩 {1} 步
+Next puzzle	下一題
+Once more	再解一次
+All puzzles	所有謎題
+From the start	從頭開始
+Games	總局數
+Longest row	最長連勝
+No help	獨力獲勝
+The aim	目標
+Take the other side's chief monkey, and you win.	吃掉對方的猴王，你就贏了。
+Or bring your own chief into the other side's camp, the row at the far end. If it can't be taken with the next move, you win too.	也可以把你的猴王送進對方陣地，也就是最遠的那一排。只要對方下一步吃不到牠，你一樣獲勝。
+You move in turns, one piece at a time.	雙方輪流走棋，一次走一枚棋子。
+The pieces	棋子
+Each piece goes one cell. The marks at its edge show which ways: a bar for straight, a dot for diagonal.	每枚棋子一次走一格。邊緣的記號表示能走的方向：短條是直走或橫走，圓點是斜走。
+The basket	籃子
+What you take goes into your basket and is yours.	吃掉的棋子會放進你的籃子，變成你的棋子。
+Instead of moving, you can put a piece from your basket on an empty cell, but not in the other side's camp and not on a peel.	輪到你時，也可以不走棋，改把籃子裡的一枚棋子放到空格上，但不能放進對方陣地，也不能放在香蕉皮上。
+A honey banana that was taken is a green one again.	蜜香蕉被吃掉後，會變回綠香蕉。
+Ripening	香蕉熟了
+A green banana only goes ahead. Once it is in the other side's camp it ripens.	綠香蕉只能往前走。進到對方陣地就會成熟，變成蜜香蕉。
+The honey banana goes every way except diagonally back.	蜜香蕉除了斜後方，每個方向都能走。
+Peels	香蕉皮
+When you move a piece, you can leave a peel where it stood.	走棋時，可以在棋子原本的格子留下一片香蕉皮。
+A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	踩到香蕉皮的棋子會往同一個方向再滑一格，那裡有對方棋子就吃掉。如果前面是棋盤邊緣或己方棋子，就停在香蕉皮那一格。踩過的香蕉皮會消失。
+Take a banana, and you have its peel. You can hold two.	吃掉香蕉，就能拿到一片香蕉皮。手上最多拿兩片。
+Draws and time	和局與時間
+The same position for the third time is a draw, and so are 100 moves each.	同一個局面第三次出現，算和局；雙方各走滿 100 步，也算和局。
+With a time limit, whoever runs out of time loses.	限時對局中，超時的一方就輸了。
+The peel rule can be switched off before a game begins.	開局前可以關閉香蕉皮規則。
+The buttons	操作方式
+By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	觸控：先點棋子，再點要去的格子，或直接拖過去。按鍵：用十字鍵和 A。
+Y  Ask for a hint	Y  看提示
+L/R  Page by page	L/R  翻頁
+L  Take a move back	L  悔一步棋
+Start  Menu	Start  選單
+In the basket	籃子裡的棋子
+Ripe	熟了
+On	開
+Quiet	小聲
+Off	關
+The handheld's	跟隨掌機
+The language of the app. Until you choose one it's the handheld's.	應用程式的語言。未選擇時跟隨掌機。
+Dark for the evening, light for the day.	晚上用深色，白天用淺色。
+Ticks in the menus, the knock of the pieces, and chimes when something happens.	選單按鍵聲、落子聲，以及各種事件的提示音。
+A bar on the top panel shows who stands better. Without it you have to find out yourself.	上方螢幕的長條會顯示誰比較有利。關掉的話，就要自己判斷了。
+You are told when your chief could be taken with the next move.	你的猴王下一步可能被吃掉時，會提醒你。
+Pieces move faster, and the computer doesn't wait before it moves.	棋子走得更快，電腦走棋前也不再停頓。
+New versions, who made the app and what it's made with.	新版本、應用程式的作者，以及所用的元件。
+To the first page.	回到首頁。
+Language	語言
+Colors	顏色
+Light	淺色
+Dark	深色
+Sounds	音效
+Warn of danger	危險提醒
+Fast moves	快速走棋
+{1} is out	{1} 已發布
+Restart to update	重啟應用程式即可更新
+Yellow sits at the bottom and begins, violet at the top.	黃方在下方，先走；紫方在上方。
+The marks at a piece's edge show where it can go, so both of you can read them.	棋子邊緣的記號表示能走的方向，坐在對面也看得懂。
+The menu can turn the board around.	可以在選單裡翻轉棋盤。
+Has just learned how the pieces move, and forgets half of it.	才剛學會棋子怎麼走，就已經忘了一半。
+Loves to lay peels, and often slips on its own.	最愛亂丟香蕉皮，卻常常自己踩到滑倒。
+Sees two moves ahead and punishes carelessness.	會往後看兩步，你一粗心就會被教訓。
+Plans three moves ahead and hardly ever errs.	會往後盤算三步，幾乎不會失誤。
+Thinks as far as it can. Beat it if you can!	能算多遠就算多遠。看你能不能打敗牠！
+Who do you play?	你要挑戰誰？
+Peel rule	香蕉皮規則
+Leave peels behind: whoever steps on one slides on	走棋時可以留下香蕉皮，誰踩到就多滑一格
+No limit	不限時
+90 seconds a move	每步 90 秒
+30 seconds a move	每步 30 秒
+Time	時間
+By chance	隨機
+The computer	電腦
+Who begins	誰先走
+Begin	開始
+Chief monkey	猴王
+Pineapple	鳳梨
+Coconut	椰子
+Green banana	綠香蕉
+Honey banana	蜜香蕉
+Banana peel	香蕉皮
+One cell any way	任何方向走一格
+One cell straight	前後左右走一格
+One cell diagonally	斜走一格
+One cell ahead	往前走一格
+All but diagonally back	除了斜後方都能走
+Step on it and you slide	踩到就會多滑一格
+Baby Monkey	猴寶寶
+Rascal Monkey	調皮猴
+Forest Monkey	森林猴
+Clever Chimp	聰明黑猩猩
+Dr. Banana	香蕉博士
+Violet	紫方
+Yellow	黃方
+The chief was taken	猴王被吃掉了
+The chief held out in the other camp	猴王在對方陣地撐住了
+There was no move left	已經無棋可走
+The same position for the third time	同一個局面第三次出現
+100 moves each, and nobody has won	雙方各走了 100 步，仍未分出勝負
+One side gave up	一方認輸
+Ended as a draw	雙方同意和局
+The time ran out	時間用完了

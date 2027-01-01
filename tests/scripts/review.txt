@@ -1,0 +1,17 @@
+# the last move of a game, and the look back at it
+wait 400
+tap 320 50
+wait 1500
+press Y
+wait 1400
+press Y
+wait 9000
+shot 00-won
+press L
+press L
+press L
+press L
+press L
+wait 300
+shot 04-review
+quit

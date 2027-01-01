@@ -1,0 +1,13 @@
+# the winning move, and B before it has landed: it counts all the same (records.conf has it, match.save is gone)
+wait 400
+tap 320 50
+wait 700
+press Y
+wait 1500
+press Y
+press B
+wait 900
+press B
+wait 600
+shot 01-home
+quit

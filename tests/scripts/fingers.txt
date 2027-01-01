@@ -1,0 +1,34 @@
+# two players, by finger alone: by drag and by tap, a peel laid, one put down out of the basket by drag
+wait 400
+page home
+wait 200
+tap 474 100
+wait 400
+tap 320 430
+wait 900
+drag 184 298 184 182
+wait 900
+shot 01-dragged
+tap 184 66
+wait 300
+tap 184 182
+wait 900
+shot 02-taken
+press X
+wait 300
+tap 300 414
+wait 300
+tap 300 298
+wait 900
+shot 03-peel
+down 586 48
+wait 100
+move 300 110
+wait 100
+move 68 182
+wait 100
+shot 04-carried
+up 68 182
+wait 900
+shot 05-put-down
+quit

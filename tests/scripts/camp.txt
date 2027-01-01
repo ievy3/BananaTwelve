@@ -1,0 +1,17 @@
+# the chief in the camp: the one to take is marked; the other side lets it stand, and it wins
+wait 400
+tap 320 50
+wait 500
+shot 01-take
+press Down
+tap 300 240
+wait 200
+shot 02-picked
+tap 300 360
+wait 1200
+shot 03-held
+press L
+press L
+wait 2500
+shot 04-back
+quit

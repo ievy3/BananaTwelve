@@ -1,0 +1,19 @@
+# what README and the Store show
+wait 400
+page home
+wait 300
+shot 02-home
+tap 320 50
+wait 1600
+shot 01-game
+page puzzles
+wait 200
+tap 200 162
+wait 500
+shot 03-puzzle
+page home
+wait 200
+tap 166 180
+wait 300
+shot 05-setup
+quit
