@@ -44,3 +44,5 @@ RG DS와 RG DS Plus 양쪽에서 해요. 2027-01-02에 RG DS(BananaOS 0.8.3)에�
 - [ ] 기기의 언어를 바꾸면 앱도 그 언어로 나오고, 글자가 잘리지 않음
 - [ ] 소리가 알맞은 크기로 나고, 기기의 소리 설정과 설정 → 소리를 따름
 - [ ] 한 시간쯤 두어도 느려지거나 꺼지지 않음
+
+README의 배너는 `python tools/make-banner.py`(`packaging/banner/`), 링크를 붙여넣은 곳에 나오는 그림은 `python tools/make-social.py`(`packaging/social.png`)로 만들어요. 뒤의 것은 GitHub 저장소의 Settings > General > Social preview에 직접 올려야 바뀌어요.

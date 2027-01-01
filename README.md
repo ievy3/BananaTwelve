@@ -1,8 +1,13 @@
 <p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><img src="packaging/logo/logo.svg" width="160" alt="A crowned monkey on a board of twelve cells, a banana peel at its feet"></p>
+<h1 align="center"><img src="packaging/banner/banner.png" width="100%" alt="BananaTwelve: twelve cells, mind the peels"></h1>
 
-<h1 align="center">BananaTwelve</h1>
+<p align="center">
+  <a href="https://github.com/ievy3/BananaTwelve/releases/latest"><img src="https://img.shields.io/github/v/release/ievy3/BananaTwelve?label=release&amp;labelColor=3e285a&amp;color=ffd23f" alt="Latest release"></a>
+  <a href="https://github.com/Bananalinux/BananaLinux"><img src="https://img.shields.io/badge/BananaOS-0.8.3-ffd23f?labelColor=3e285a" alt="Tested with BananaOS 0.8.3"></a>
+  <a href="#tested-on"><img src="https://img.shields.io/badge/for-RG%20DS%20%C2%B7%20RG%20DS%20Plus-ffd23f?labelColor=3e285a" alt="For the RG DS and the RG DS Plus"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-ffd23f?labelColor=3e285a" alt="License: GPL 3.0 or later"></a>
+</p>
 
 <p align="center"><strong>A quick board game on twelve cells, with banana peels to slip on.</strong><br>For the RG DS and the RG DS Plus with <a href="https://github.com/Bananalinux/BananaLinux">BananaOS</a>: the board under your finger on the bottom screen, everything you need to know on the top one.</p>
 

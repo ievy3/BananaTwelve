@@ -1,8 +1,13 @@
 <p align="center"><a href="README.md">English</a> · <strong>한국어</strong></p>
 
-<p align="center"><img src="packaging/logo/logo.svg" width="160" alt="열두 칸 판 위의 왕관 쓴 원숭이와 바나나 껍질"></p>
+<h1 align="center"><img src="packaging/banner/banner-ko.png" width="100%" alt="바나나 열두칸 (BananaTwelve)"></h1>
 
-<h1 align="center">바나나 열두칸 (BananaTwelve)</h1>
+<p align="center">
+  <a href="https://github.com/ievy3/BananaTwelve/releases/latest"><img src="https://img.shields.io/github/v/release/ievy3/BananaTwelve?label=release&amp;labelColor=3e285a&amp;color=ffd23f" alt="Latest release"></a>
+  <a href="https://github.com/Bananalinux/BananaLinux"><img src="https://img.shields.io/badge/BananaOS-0.8.3-ffd23f?labelColor=3e285a" alt="Tested with BananaOS 0.8.3"></a>
+  <a href="#확인한-것"><img src="https://img.shields.io/badge/for-RG%20DS%20%C2%B7%20RG%20DS%20Plus-ffd23f?labelColor=3e285a" alt="For the RG DS and the RG DS Plus"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-ffd23f?labelColor=3e285a" alt="License: GPL 3.0 or later"></a>
+</p>
 
 <p align="center"><strong>열두 칸에서 벌이는 짧은 수싸움, 그리고 미끄러운 바나나 껍질.</strong><br>RG DS와 RG DS Plus의 BananaOS 전용 앱이에요. 아래 화면에는 손가락으로 두는 판, 위 화면에는 말의 움직임과 형세가 나와요.</p>
 
