@@ -128,7 +128,7 @@ namespace app
 					}, 21},
 					{{16, 184, 608, 92}, tr("Update by itself"), tr("New versions are fetched, and put in at the next start"), [this] {
 						app.store.set.updates = !app.store.set.updates;
-						app.store.save();
+						app.saveSettings();
 						app.refresh();
 					}, 19}};
 				tiles.all[0].with(icon);

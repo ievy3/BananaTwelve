@@ -209,7 +209,7 @@ namespace app
 				done = true;
 				input.rest();
 				app.sound(Sounds::Solved);
-				if (!helped && app.records.solved.insert(n + 1).second) app.aside([r = app.records] { r.save(); });
+				if (!helped && app.records.solved.insert(n + 1).second) app.save([r = app.records] { return r.save(); });
 				show();
 				tiles.chosen = 0;
 				app.refresh();

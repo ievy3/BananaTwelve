@@ -29,6 +29,7 @@ New versions are fetched, and put in at the next start	Neue Versionen laden und 
 The update is ready and is put in at the next start.	Das Update ist bereit und wird beim nächsten Öffnen installiert.
 This copy can't update itself. New versions come from where it was installed.	Diese Kopie kann sich nicht selbst aktualisieren. Neue Versionen gibt es dort, wo du sie herhast.
 There isn't enough space on the card.	Auf der Karte ist nicht genug Platz.
+It can't be saved on the card.	Auf der Karte kann nicht gespeichert werden.
 The download was damaged. Nothing was changed.	Der Download war beschädigt. Es wurde nichts geändert.
 GitHub can't be reached. Check the Wi-Fi.	GitHub ist nicht erreichbar. Prüfe das WLAN.
 Version {1} is ready. It's put in at the next start.	Version {1} ist bereit. Sie wird beim nächsten Öffnen installiert.

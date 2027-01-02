@@ -29,6 +29,7 @@ New versions are fetched, and put in at the next start	Uudet versiot ladataan ja
 The update is ready and is put in at the next start.	Päivitys on valmis ja asennetaan seuraavassa käynnistyksessä.
 This copy can't update itself. New versions come from where it was installed.	Tämä kopio ei voi päivittää itseään. Uudet versiot saa sieltä, mistä se asennettiin.
 There isn't enough space on the card.	Kortilla ei ole tarpeeksi tilaa.
+It can't be saved on the card.	Kortille ei voi tallentaa.
 The download was damaged. Nothing was changed.	Lataus oli vioittunut. Mitään ei muutettu.
 GitHub can't be reached. Check the Wi-Fi.	GitHubiin ei saada yhteyttä. Tarkista Wi-Fi.
 Version {1} is ready. It's put in at the next start.	Versio {1} on valmis. Se asennetaan seuraavassa käynnistyksessä.

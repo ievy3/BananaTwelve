@@ -29,6 +29,7 @@ New versions are fetched, and put in at the next start	새 버전을 받아 두�
 The update is ready and is put in at the next start.	업데이트가 준비됐어요. 다음에 켤 때 적용돼요.
 This copy can't update itself. New versions come from where it was installed.	이 앱은 스스로 업데이트할 수 없어요. 설치한 곳에서 새 버전을 받으세요.
 There isn't enough space on the card.	카드에 공간이 부족해요.
+It can't be saved on the card.	카드에 저장할 수 없어요.
 The download was damaged. Nothing was changed.	받은 파일이 손상됐어요. 바뀐 것은 없어요.
 GitHub can't be reached. Check the Wi-Fi.	GitHub에 연결할 수 없어요. 와이파이를 확인하세요.
 Version {1} is ready. It's put in at the next start.	{1} 버전을 받았어요. 다음에 켤 때 적용돼요.

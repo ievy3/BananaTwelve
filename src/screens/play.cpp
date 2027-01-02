@@ -135,7 +135,7 @@ namespace app
 					if (app.store.set.warn && mine >= 0 && p.attacked(mine, !p.turn)) danger = mine;
 					if (camped) danger = theirs;	// (the one to take is marked, not the one to guard: taking it wins)
 					if (danger >= 0) app.sound(Sounds::Danger);
-					if (m.setup.clock) { left = m.setup.clock * 1000LL; resume(); }
+					if (m.setup.clock) { left = m.setup.clock * 1000LL; endsAt = 0; resume(); }	// (after a move taken back the clock still runs, for the one before)
 				}
 				think();
 				fill();
@@ -186,14 +186,14 @@ namespace app
 				fill();
 				app.refresh();
 			}
-			void keep() { app.aside([dir = app.store.folder(), copy = m] { keepMatch(dir, copy); }); }
+			void keep() { app.save([dir = app.store.folder(), copy = m] { return keepMatch(dir, copy); }); }
 			// at once when it's over, whatever is pressed next
 			void count()
 			{
 				if (counted) return;
 				counted = true;
 				app.records.count(m);
-				app.aside([dir = app.store.folder(), copy = m, r = app.records] { keepMatch(dir, copy); r.save(); });
+				app.save([dir = app.store.folder(), copy = m, r = app.records] { const bool kept = keepMatch(dir, copy); return r.save() && kept; });
 			}
 
 			void finish()

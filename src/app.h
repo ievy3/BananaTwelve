@@ -40,6 +40,8 @@ namespace app
 		void sound(Sounds::Kind k) { heard = std::max(heard, k); }	// (one at a time: the one that matters most)
 		// done on a thread of its own, in order, so that a slow card holds nothing up. With copies of what it needs: what's here is the main thread's
 		void aside(std::function<void()> f) { errands.run(std::move(f)); }
+		void save(std::function<bool()> f);	// the same for what writes to the card. false: it couldn't, and that's said
+		void saveSettings() { save([s = store] { return s.save(); }); }
 		void saved() { errands.finish(); }	// waits till all that was given aside() is done
 		bool holds(Button b) const { return downs >> (int)b & 1; }	// it's down now
 		void refresh() { top.dirty = bottom.dirty = true; }
@@ -58,6 +60,7 @@ namespace app
 		void lookAtWifi();
 		void settle();	// goes to the next screen, if there is one
 		void play();	// what sound() was told
+		void unsaved();	// a save() has failed: it's said, once on each screen
 		Uint32 evDone;
 		uint64_t seed = 0;
 		Jobs fetching;	// for the app's own updates
@@ -71,6 +74,7 @@ namespace app
 		Button held = Button::None;	// a direction, which is pressed again and again while it is
 		int64_t heldAt = 0, repeatAt = 0, wifiAt = 0, toastUntil = 0, toastAt = 0;
 		std::string toastText;
+		bool warned = false, unsaid = false;	// that nothing can be saved: it's been said on this screen; it's still to be said
 		bool wifi = false, shut = false, deaf = false;	// deaf: the finger on the panel came down on another screen
 	};
 }

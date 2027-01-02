@@ -92,7 +92,7 @@ namespace app
 				s.mine = two || first == 0 ? 0 : first == 2 ? 1 : (int)(app.dice() >> 33 & 1);
 				app.go(playScreen(app, Match(s)));
 			}
-			void changed() { app.store.save(); const int at = tiles.chosen; fill(); tiles.chosen = at; app.refresh(); }
+			void changed() { app.saveSettings(); const int at = tiles.chosen; fill(); tiles.chosen = at; app.refresh(); }
 			void fill()
 			{
 				Settings& s = app.store.set;

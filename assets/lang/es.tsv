@@ -29,6 +29,7 @@ New versions are fetched, and put in at the next start	Descarga las versiones nu
 The update is ready and is put in at the next start.	Actualización lista. Se instalará al volver a abrir la app.
 This copy can't update itself. New versions come from where it was installed.	Esta copia no puede actualizarse sola. Busca las versiones nuevas donde la instalaste.
 There isn't enough space on the card.	No hay espacio suficiente en la tarjeta.
+It can't be saved on the card.	No se puede guardar en la tarjeta.
 The download was damaged. Nothing was changed.	La descarga llegó dañada. No se ha cambiado nada.
 GitHub can't be reached. Check the Wi-Fi.	No se puede conectar con GitHub. Revisa el Wi-Fi.
 Version {1} is ready. It's put in at the next start.	Versión {1} lista. Se instalará al volver a abrir la app.

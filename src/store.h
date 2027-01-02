@@ -23,7 +23,7 @@ namespace app
 	{
 	public:
 		void load(const std::string& dir);
-		void save() const;
+		bool save() const;
 		const std::string& folder() const { return dir; }
 		Settings set;
 

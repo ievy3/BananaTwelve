@@ -29,6 +29,7 @@ New versions are fetched, and put in at the next start	Новые версии �
 The update is ready and is put in at the next start.	Обновление готово и установится при следующем запуске.
 This copy can't update itself. New versions come from where it was installed.	Эта копия не обновляется сама. Бери новые версии там, откуда она установлена.
 There isn't enough space on the card.	На карте недостаточно места.
+It can't be saved on the card.	Не удаётся сохранить на карту.
 The download was damaged. Nothing was changed.	Загруженный файл повреждён. Ничего не изменилось.
 GitHub can't be reached. Check the Wi-Fi.	GitHub недоступен. Проверь Wi-Fi.
 Version {1} is ready. It's put in at the next start.	Версия {1} готова. Она установится при следующем запуске.

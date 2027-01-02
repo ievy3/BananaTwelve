@@ -66,14 +66,14 @@ namespace app
 					{{16, 66, 300, 92}, tr("Language"), language, [this] { app.go(languageScreen(app)); }, 19},
 					{{324, 66, 300, 92}, tr("Colors"), app.store.set.light ? tr("Light") : tr("Dark"), [this] {
 						app.store.set.light = !app.store.set.light;
-						app.store.save();
+						app.saveSettings();
 						setTheme(app.store.set.light);
 						app.refresh();
 					}, 19},
 					{{16, 166, 300, 92}, tr("Sounds"), soundsNow(app.store.set.sounds), [this] {
 						auto& s = app.store.set.sounds;
 						s = s.empty() ? "on" : s == "on" ? "quiet" : s == "quiet" ? "off" : "";
-						app.store.save();
+						app.saveSettings();
 						app.sounds.level(s);	// (the press itself lets it be heard)
 					}, 19},
 					{{324, 166, 300, 92}, tr("Who stands better"), "", [this] { flip(app.store.set.odds); }, 18},
@@ -88,7 +88,7 @@ namespace app
 				tiles.all[5].toggle = app.store.set.fast;
 				tiles.all[6].on = update == Updater::Found || update == Updater::Ready;
 			}
-			void flip(bool& b) { b = !b; app.store.save(); app.refresh(); }
+			void flip(bool& b) { b = !b; app.saveSettings(); app.refresh(); }
 			Tiles tiles;
 		};
 
@@ -135,7 +135,7 @@ namespace app
 					const bool on = app.store.set.text == code;
 					tiles.all.push_back({{16 + i % across * (w + 8), 66 + i / across * (h + 8), w, h}, i ? all[i - 1].name : std::string(tr("The handheld's")), "", [this, code] {
 						app.store.set.text = code;
-						app.store.save();
+						app.saveSettings();
 						app.speak();
 						const int at = tiles.chosen;
 						fill();

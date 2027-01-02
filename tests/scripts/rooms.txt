@@ -76,4 +76,5 @@ room 17 600 1 0 One side gave up
 room 17 600 1 0 Ended as a draw
 room 17 600 1 0 The time ran out
 room 21 330 1 1 Menu
+room 17 530 2 0 It can't be saved on the card.
 quit

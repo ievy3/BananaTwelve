@@ -74,10 +74,10 @@ namespace app
 		}
 	}
 
-	void Store::save() const
+	bool Store::save() const
 	{
 		auto on = [](bool b) { return b ? "on" : "off"; };
-		writeWhole(dir + "/settings.conf", "text=" + set.text + "\ntheme=" + (set.light ? "light" : "dark") + "\nsounds=" + set.sounds + "\nupdates=" + on(set.updates) + "\nodds=" + on(set.odds) + "\nfast=" + on(set.fast)
+		return writeWhole(dir + "/settings.conf", "text=" + set.text + "\ntheme=" + (set.light ? "light" : "dark") + "\nsounds=" + set.sounds + "\nupdates=" + on(set.updates) + "\nodds=" + on(set.odds) + "\nfast=" + on(set.fast)
 			+ "\nwarn=" + on(set.warn) + "\nlevel=" + std::to_string(set.level) + "\nrule=" + std::to_string(set.rule) + "\nfirst=" + std::to_string(set.first) + "\nclock=" + std::to_string(set.clock) + "\n");
 	}
 }

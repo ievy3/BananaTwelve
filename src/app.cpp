@@ -73,6 +73,7 @@ namespace app
 			deaf = true;
 			backDown = false;
 			turnedAt = bootMs();
+			warned = false;
 			refresh();
 		}
 	}
@@ -127,6 +128,7 @@ namespace app
 		held = Button::None;
 		downs = 0;
 		if (!closed) refresh();
+		if (!closed && unsaid) unsaved();
 	}
 
 	void App::woke()
@@ -184,6 +186,26 @@ namespace app
 		if (!toastUntil) toastAt = bootMs();
 		toastUntil = bootMs() + ms;
 		bottom.dirty = true;
+	}
+
+	void App::save(std::function<bool()> f)
+	{
+		aside([this, f = std::move(f)] {
+			if (f()) return;
+			SDL_Event e = {};
+			e.type = evDone;
+			e.user.data1 = new Jobs::Done([this] { unsaved(); });
+			if (SDL_PushEvent(&e) != 1) delete (Jobs::Done*)e.user.data1;
+		});
+	}
+
+	void App::unsaved()
+	{
+		unsaid = shut;	// (it waits till somebody can see it)
+		if (warned || shut) return;
+		warned = true;
+		logf("saving: failed");
+		toast(tr("It can't be saved on the card."), 5000);
 	}
 
 	void App::draw()
