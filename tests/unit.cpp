@@ -854,6 +854,19 @@ static void files(const std::string& tmp)
 		x.load(tmp + "/nowhere");
 		CHECK(!x.row && !x.longest && x.solved.empty() && !x.save());
 	}
+	// the puzzles were others before 0.3.0: what was solved of those doesn't count, the games do
+	{
+		const std::string d = fresh(tmp, "before3");
+		put(d + "/records.conf", "level2=3 1 0 2\nrow=1 2\nsolved=1 2 3 \n");
+		Records x;
+		x.load(d);
+		CHECK(x.solved.empty() && x.level[1].won == 3 && x.longest == 2);
+		x.solved.insert(5);
+		x.save();
+		Records y;
+		y.load(d);
+		CHECK(y.solved == std::set<int>{5} && y.level[1].won == 3);
+	}
 	// the settings
 	{
 		const std::string d = fresh(tmp, "store");

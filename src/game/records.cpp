@@ -31,7 +31,8 @@ namespace app
 			int i, a, b, c, e;
 			if (sscanf(l.c_str(), "level%d=%d %d %d %d", &i, &a, &b, &c, &e) == 5 && i >= 1 && i <= 5 && a >= 0 && b >= 0 && c >= 0 && e >= 0) { level[i - 1] = {a, b, c}; clean[i - 1] = std::min(a, e); }
 			else if (sscanf(l.c_str(), "row=%d %d", &a, &b) == 2 && a >= 0 && b >= 0) { row = a; longest = std::max(a, b); }
-			else if (l.compare(0, 7, "solved=") == 0) { std::istringstream s(l.substr(7)); for (int n; s >> n;) if (n > 0) solved.insert(n); }
+			else if (l.compare(0, 9, "solved-2=") == 0) { std::istringstream s(l.substr(9));	// (before 0.3.0 "solved=": those were other puzzles)
+				 for (int n; s >> n;) if (n > 0) solved.insert(n); }
 		}
 		return true;
 	}
@@ -40,7 +41,7 @@ namespace app
 	{
 		std::ostringstream o;
 		for (int i = 0; i < 5; i++) o << "level" << i + 1 << '=' << level[i].won << ' ' << level[i].lost << ' ' << level[i].drawn << ' ' << clean[i] << '\n';
-		o << "row=" << row << ' ' << longest << "\nsolved=";
+		o << "row=" << row << ' ' << longest << "\nsolved-2=";
 		for (int n : solved) o << n << ' ';
 		o << '\n';
 		return writeWhole(dir + "/records.conf", o.str());

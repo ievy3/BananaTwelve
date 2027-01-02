@@ -24,7 +24,8 @@ namespace app
 					const bool done = a.records.solved.count(i + 1);
 					if (!done && next < 0) next = i;
 					tiles.all.push_back({{17 + i % ACROSS * 61, 66 + i / ACROSS * (h + 6), 56, h}, std::to_string(i + 1), "", [this, i] { app.go(puzzleScreen(app, i)); }, 18, done});
-					tiles.all.back().small = true;
+					// (how hard: the monkey of that level)
+					tiles.all.back().with([level = std::clamp(puzzles()[(size_t)i].moves, 1, 5)](Panel& p, SDL_Rect r) { p.monkey(level, r.x - 6, r.y - 7, r.w + 12); }).small = true;
 				}
 				tiles.chosen = std::max(0, next);
 			}

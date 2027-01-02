@@ -1,7 +1,8 @@
-// Finds the puzzles: make-puzzles <file> [games] writes them, make-puzzles verify <file> proves what's in there.
+// Finds the puzzles: make-puzzles find <pool> [games] writes down all there are in so many games (some 2 s each),
+// make-puzzles choose <pool> <file> picks the 60 hardest that are unlike each other, make-puzzles verify <file> proves them.
 // g++ -std=c++17 -O3 -march=native -Isrc -pthread tools/make-puzzles.cpp src/ai/brain.cpp src/game/rules.cpp src/game/puzzles.cpp
 //
-// Two that err play from random openings; where one of them has a forced win of 1 to 4 moves and only one first move that
+// Two that err play from random openings; where one of them has a forced win of 1 to 5 moves and only one first move that
 // keeps it, there's a puzzle. The Brain finds them, and a prover of its own in here, which leaves nothing out, makes sure.
 // The same number of games gives the same file, on however many threads.
 #include "ai/brain.h"
@@ -15,6 +16,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <fstream>
+#include <sstream>
 #include <string>
 #include <thread>
 using namespace app;
@@ -22,11 +24,11 @@ using namespace app;
 // (puzzles.cpp wants it. Built by hand there's no app log: then this one's used)
 __attribute__((weak)) void app::logf(const char* f, ...) { va_list a; va_start(a, f); vprintf(f, a); va_end(a); printf("\n"); }
 
-static constexpr int MOST = 4, THREADS = 6, GAMES = 300;
-static constexpr int WANTED[MOST + 1] = {0, 8, 22, 20, 10};	// how many of each length
-static constexpr int PEELED[MOST + 1] = {0, 4, 10, 10, 5};	// of those at least: the winning line needs a peel
-static constexpr int PEELED_FIRST[MOST + 1] = {0, 4, 6, 5, 2};	// and its first move does
-static constexpr int CAPTURES[MOST + 1] = {0, 8, 4, 4, 2};	// at most: begin by taking something
+static constexpr int MOST = 5, THREADS = 10, GAMES = 400;
+static constexpr int WANTED[MOST + 1] = {0, 2, 4, 18, 20, 16};	// how many of each length
+static constexpr int PEELED[MOST + 1] = {0, 1, 2, 9, 10, 8};	// of those at least: the winning line needs a peel
+static constexpr int PEELED_FIRST[MOST + 1] = {0, 1, 1, 5, 5, 4};	// and its first move does
+static constexpr int CAPTURES[MOST + 1] = {0, 2, 0, 2, 3, 3};	// at most: begin by taking something
 
 static uint64_t mixed(uint64_t x) { x += 0x9e3779b97f4a7c15ull; x = (x ^ x >> 30) * 0xbf58476d1ce4e5b9ull; x = (x ^ x >> 27) * 0x94d049bb133111ebull; return x ^ x >> 31; }
 
@@ -121,7 +123,7 @@ struct Found
 	bool takes = false, camp = false;	// the first move takes something; it ends in the camp
 	bool peel = false, peelFirst = false;	// the solver needs one somewhere, with the first move
 	int hard = 0;
-	bool odd = false;	// the Brain sees it another way than the prover
+	bool attacks = false;	// the first move threatens the chief: what anybody tries first
 };
 
 // as side 0 sees it, and its mirror image
@@ -209,6 +211,9 @@ static void follow(Prover& v, Found& f)
 			f.mover = best.drop() ? best.kind() + KINDS : Position::kind(p.at[best.from]);
 			f.takes = t.taken >= 0;
 			f.peelFirst = needs;
+			Position q = p;
+			q.play(best);
+			f.attacks = t.taken != Chief && q.attacked(q.chief(q.turn), p.turn);
 		}
 		f.peel |= needs;
 		f.line.push_back(best);
@@ -254,7 +259,7 @@ static int hardness(Brain& b, Prover& v, const Found& f)
 	Position q = f.p;
 	q.play(f.first);
 	if (f.n > 1) for (const Move& m : q.moves()) { Position r = q; r.play(m); lasting += !m.peel && !v.win(r, f.n - 2); }
-	return std::min(tempting, 12) * 2 + nearly * 3 + std::min(lasting, 12) + (f.takes ? 0 : 3) + (f.first.peel ? 4 : 0) + (f.mover >= KINDS ? 2 : 0);
+	return std::min(tempting, 12) * 2 + nearly * 3 + std::min(lasting, 12) + (f.takes ? 0 : 3) + (f.attacks ? 0 : 8) + (f.first.peel ? 4 : 0) + (f.mover >= KINDS ? 2 : 0);
 }
 
 // what the Brain says of it: exactly n with that first move alone
@@ -334,14 +339,15 @@ static std::string lineText(const std::vector<Move>& l) { std::string s; for (co
 
 static void summary(const std::vector<Found>& all)
 {
-	int n[MOST + 1] = {}, peel = 0, first = 0, camps = 0, takes = 0, side[2] = {}, mover[KINDS * 2] = {};
-	for (auto& f : all) { n[f.n]++; peel += f.peel; first += f.peelFirst; camps += f.camp; takes += f.takes && f.n > 1; side[f.p.turn]++; mover[f.mover]++; }
-	printf("%d puzzles: %d/%d/%d/%d of 1/2/3/4 moves; peel in the line %d, with the first move %d; end: chief taken %d, camp %d; begin by taking (2 and up) %d; side 0 %d, side 1 %d\nfirst mover:", (int)all.size(), n[1], n[2], n[3], n[4], peel, first, (int)all.size() - camps, camps, takes, side[0], side[1]);
+	int n[MOST + 1] = {}, attacks = 0, peel = 0, first = 0, camps = 0, takes = 0, side[2] = {}, mover[KINDS * 2] = {};
+	for (auto& f : all) { n[f.n]++; peel += f.peel; first += f.peelFirst; camps += f.camp; takes += f.takes && f.n > 1; attacks += f.attacks; side[f.p.turn]++; mover[f.mover]++; }
+	printf("%d puzzles: %d/%d/%d/%d/%d of 1/2/3/4/5 moves; peel in the line %d, with the first move %d; end: chief taken %d, camp %d; begin by taking (2 and up) %d, by threatening the chief %d; side 0 %d, side 1 %d\nfirst mover:", (int)all.size(), n[1], n[2], n[3], n[4], n[5], peel, first, (int)all.size() - camps, camps, takes, attacks, side[0], side[1]);
 	for (int i = 0; i < KINDS * 2; i++) if (mover[i]) printf(" %s %d", MOVERS[i], mover[i]);
 	printf("\n");
 }
 
-static int make(const char* file, int games)
+// The pool: a line for each, what's in Found and then the position
+static int find(const char* file, int games)
 {
 	std::vector<std::vector<Found>> by(games);
 	std::vector<std::thread> ts;
@@ -352,8 +358,37 @@ static int make(const char* file, int games)
 		for (int i; (i = next++) < games;) { deep.forget(); playOne(i + 1, quick, deep, v, by[i]); }
 	});
 	for (auto& t : ts) t.join();
+	std::ofstream out(file, std::ios::binary);
+	int n = 0;
+	for (auto& g : by) for (auto& f : g)
+	{
+		n++;
+		out << f.n << ' ' << f.game << ' ' << f.mover << ' ' << f.takes << f.camp << f.peel << f.peelFirst << f.attacks << ' ' << f.hard << ' ' << f.line.size();
+		for (const Move& m : f.line) out << ' ' << (int)m.from << ' ' << (int)m.to << ' ' << m.peel;
+		out << ' ' << f.p.text() << '\n';
+	}
+	printf("%d found in %d games\n", n, games);
+	return out.good() ? 0 : 1;
+}
+
+static int choose(const char* from, const char* file)
+{
 	std::vector<Found> pool[MOST + 1], chosen;
-	for (auto& g : by) for (auto& f : g) pool[f.n].push_back(f);
+	std::ifstream in(from);
+	for (std::string l; std::getline(in, l);)
+	{
+		std::istringstream s(l);
+		Found f;
+		std::string flags, text;
+		size_t moves = 0;
+		s >> f.n >> f.game >> f.mover >> flags >> f.hard >> moves;
+		for (size_t i = 0; i < moves; i++) { int a = 0, b = 0, c = 0; s >> a >> b >> c; f.line.push_back({(int8_t)a, (int8_t)b, c == 1}); }
+		std::getline(s >> std::ws, text);
+		if (!s || f.n < 1 || f.n > MOST || flags.size() != 5 || f.line.empty() || !Position::read(text, f.p)) { printf("can't be read: %s\n", l.c_str()); return 1; }
+		f.first = f.line[0];
+		f.takes = flags[0] == '1', f.camp = flags[1] == '1', f.peel = flags[2] == '1', f.peelFirst = flags[3] == '1', f.attacks = flags[4] == '1';
+		pool[f.n].push_back(f);
+	}
 	Brain brain(18);
 	int mover[KINDS * 2] = {}, camps = 0, odd = 0;
 	for (int n = MOST; n >= 1; n--)
@@ -376,7 +411,7 @@ static int make(const char* file, int games)
 				if (PEELED[n] - peel >= left && !f.peel) continue;
 				// (the ones chosen so far: as unlike them as can be)
 				const double all = chosen.size() + 1.0;
-				double s = std::min(f.hard, 40) / 40.0 - mover[f.mover] / all * 5 - (f.camp ? camps : all - 1 - camps) / all * 2;
+				double s = std::min(f.hard, 70) / 14.0 - mover[f.mover] / all * 5 - (f.camp ? camps : all - 1 - camps) / all * 2;
 				s += (f.peelFirst && pf < PEELED_FIRST[n]) * 1.0 + (f.peel && peel < PEELED[n]) * 0.6 + (n > 1 && f.takes) * (takes * 2 < CAPTURES[n] ? 0.5 : -0.5);
 				if (s <= top) continue;
 				bool like = false;
@@ -437,7 +472,7 @@ static int verify(const std::string& file)
 		for (auto& o : all) if (!apartAnyWay(o.p, f.p)) wrong("twice");
 		if (!all.empty() && (all.back().n > f.n)) wrong("out of order");
 		all.push_back(f);
-		printf("%2d. %d  %-52s %-34s %-13s %s%s%s hard %d\n", (int)all.size(), f.n, f.p.text().c_str(), lineText(f.line).c_str(), MOVERS[f.mover], f.camp ? "camp " : "chief", f.peelFirst ? " PEEL" : f.peel ? " peel" : "", f.takes ? " takes" : "", f.hard);
+		printf("%2d. %d  %-52s %-34s %-13s %s%s%s hard %d\n", (int)all.size(), f.n, f.p.text().c_str(), lineText(f.line).c_str(), MOVERS[f.mover], f.camp ? "camp " : "chief", f.peelFirst ? " PEEL" : f.peel ? " peel" : "", f.takes ? " takes" : f.attacks ? " attacks" : "", f.hard);
 	}
 	summary(all);
 	// (the app reads them from a folder, always by the same name)
@@ -451,6 +486,8 @@ static int verify(const std::string& file)
 int main(int argc, char** argv)
 {
 	if (argc == 3 && !strcmp(argv[1], "verify")) return verify(argv[2]);
-	if (argc < 2 || !strcmp(argv[1], "verify")) { printf("make-puzzles <file> [games]\nmake-puzzles verify <file>\n"); return 2; }
-	return make(argv[1], argc > 2 ? atoi(argv[2]) : GAMES);
+	if (argc >= 3 && !strcmp(argv[1], "find")) return find(argv[2], argc > 3 ? atoi(argv[3]) : GAMES);
+	if (argc == 4 && !strcmp(argv[1], "choose")) return choose(argv[2], argv[3]);
+	printf("make-puzzles find <pool> [games]\nmake-puzzles choose <pool> <file>\nmake-puzzles verify <file>\n");
+	return 2;
 }

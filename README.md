@@ -33,7 +33,7 @@
 
 - **Five computer opponents**, from Baby Monkey, who forgets half the rules, to Dr. Banana, who thinks as far as it can.
 - **Two players on one handheld.** Marks at the pieces' edges show where each one can go, from both sides of the table.
-- **60 puzzles:** win by force in one to four moves.
+- **60 puzzles:** win by force in one to five moves. Nine of ten take three or more, and a monkey on each shows how hard it is.
 - **The peel rule**, which is this game's own, and **three sets of rules** to choose from: fair, open and classic.
 - **Hints**, moves to take back, a warning when your chief is in danger, and an optional limit of 90 or 30 seconds a move.
 - **Who stands better:** a bar moves with every move, and after the game you can go through it and see the mistakes.
