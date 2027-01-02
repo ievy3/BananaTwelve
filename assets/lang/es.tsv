@@ -137,10 +137,8 @@ Peels	Las cáscaras
 When you move a piece, you can leave a peel where it stood.	Al mover una pieza, puedes dejar una cáscara donde estaba.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	La pieza que pisa una cáscara resbala una casilla más en la misma dirección y captura la pieza rival que haya allí. En el borde, o ante una pieza de su bando, se queda donde está. La cáscara desaparece siempre.
 Take a banana, and you have its peel. You can hold two.	Captura un plátano y tendrás su cáscara. Puedes guardar hasta dos.
-Draws and time	Empates y tiempo
 The same position for the third time is a draw, and so are 100 moves each.	Es empate si la misma posición sale por tercera vez, o tras 100 jugadas por bando.
 With a time limit, whoever runs out of time loses.	Con límite de tiempo, pierde quien lo agote.
-The peel rule can be switched off before a game begins.	La regla de las cáscaras se puede desactivar antes de empezar.
 The buttons	Los controles
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Con el dedo: toca una pieza y luego su destino, o arrástrala. Con los botones: la cruceta y A.
 Y  Ask for a hint	Y  Pedir una pista
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	Ve dos jugadas por delante y cas
 Plans three moves ahead and hardly ever errs.	Planea tres jugadas por delante y casi nunca falla.
 Thinks as far as it can. Beat it if you can!	Piensa hasta donde puede. ¡Gánale si puedes!
 Who do you play?	¿Contra quién juegas?
-Peel rule	Regla de las cáscaras
-Leave peels behind: whoever steps on one slides on	Deja cáscaras al moverte: quien pise una resbala
 No limit	Sin límite
 90 seconds a move	90 segundos por jugada
 30 seconds a move	30 segundos por jugada
@@ -216,3 +212,11 @@ The same position for the third time	La misma posición por tercera vez
 One side gave up	Un bando se rindió
 Ended as a draw	Terminó en empate
 The time ran out	Se acabó el tiempo
+Classic	Clásicas
+Open	Abiertas
+Fair	Justas
+Classic rules: there are no peels.	Reglas clásicas: no hay cáscaras.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	Reglas abiertas: al principio no hay cáscaras en el tablero. Las consigues al capturar plátanos.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	Reglas justas: hay una cáscara delante de la piña de quien empieza, porque empezar es un poco más difícil.
+Draws, time and rules	Empates, tiempo y reglas
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	Las reglas se eligen antes de la partida. Justas: hay una cáscara delante de la piña de quien empieza. Abiertas: al principio no hay ninguna. Clásicas: sin cáscaras.

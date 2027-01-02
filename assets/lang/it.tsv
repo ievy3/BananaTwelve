@@ -137,10 +137,8 @@ Peels	Le bucce
 When you move a piece, you can leave a peel where it stood.	Quando muovi un pezzo, puoi lasciare una buccia dov'era.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Il pezzo che calpesta una buccia scivola di un'altra casella nella stessa direzione e cattura il pezzo rivale che trova lì. Al bordo, o davanti a un pezzo alleato, resta dov'è. La buccia sparisce sempre.
 Take a banana, and you have its peel. You can hold two.	Cattura una banana e avrai la sua buccia. Puoi tenerne due.
-Draws and time	Pareggi e tempo
 The same position for the third time is a draw, and so are 100 moves each.	È pari se la stessa posizione compare per la terza volta, o dopo 100 mosse a testa.
 With a time limit, whoever runs out of time loses.	Con un limite di tempo, perde chi lo esaurisce.
-The peel rule can be switched off before a game begins.	La regola delle bucce si può disattivare prima di iniziare.
 The buttons	I comandi
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Con il dito: tocca un pezzo e poi la casella d'arrivo, o trascinalo. Con i tasti: croce direzionale e A.
 Y  Ask for a hint	Y  Chiedi un aiuto
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	Vede due mosse avanti e punisce 
 Plans three moves ahead and hardly ever errs.	Pianifica tre mosse avanti e non sbaglia quasi mai.
 Thinks as far as it can. Beat it if you can!	Pensa fin dove può arrivare. Battilo, se ci riesci!
 Who do you play?	Contro chi giochi?
-Peel rule	Regola delle bucce
-Leave peels behind: whoever steps on one slides on	Lascia bucce dietro di te: chi ne calpesta una scivola
 No limit	Senza limite
 90 seconds a move	90 secondi a mossa
 30 seconds a move	30 secondi a mossa
@@ -216,3 +212,11 @@ The same position for the third time	La stessa posizione per la terza volta
 One side gave up	Un giocatore si è arreso
 Ended as a draw	Finita in parità
 The time ran out	Il tempo è scaduto
+Classic	Classiche
+Open	Aperte
+Fair	Eque
+Classic rules: there are no peels.	Regole classiche: non ci sono bucce.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	Regole aperte: all'inizio non ci sono bucce sul tabellone. Le ottieni catturando banane.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	Regole eque: c'è una buccia davanti all'ananas di chi inizia, perché iniziare è un po' più difficile.
+Draws, time and rules	Pareggi, tempo e regole
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	Le regole si scelgono prima della partita. Eque: c'è una buccia davanti all'ananas di chi inizia. Aperte: all'inizio non ce n'è nessuna. Classiche: senza bucce.

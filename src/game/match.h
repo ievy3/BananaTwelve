@@ -10,7 +10,7 @@ namespace app
 	{
 		bool two = false;	// two people on this handheld; else one against the computer
 		int level = 3;	// the computer's, 1..5
-		bool peels = true;	// the peel rule
+		Rule rule = Rule::Open;
 		int mine = 0;	// the side the (first) person has: 0 begins
 		int clock = 0;	// seconds for each move; 0: no limit
 		int won[2] = {}, drawn = 0;	// the games before this one in a row: by the first person, by the other one or the computer

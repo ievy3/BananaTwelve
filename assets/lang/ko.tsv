@@ -137,10 +137,8 @@ Peels	껍질
 When you move a piece, you can leave a peel where it stood.	말을 움직일 때, 떠난 칸에 껍질을 남길 수 있어요.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	껍질을 밟은 말은 같은 방향으로 한 칸 더 미끄러지고, 거기 있는 상대 말을 잡아요. 판 끝이거나 자기편 말이 있으면 그 자리에 멈춰요. 밟은 껍질은 사라져요.
 Take a banana, and you have its peel. You can hold two.	바나나를 잡으면 껍질이 1장 생겨요. 2장까지 들 수 있어요.
-Draws and time	무승부와 시간
 The same position for the third time is a draw, and so are 100 moves each.	같은 모양이 세 번 나오면 무승부예요. 서로 100수씩 둬도 무승부예요.
 With a time limit, whoever runs out of time loses.	시간 제한이 있으면 시간을 다 쓴 쪽이 져요.
-The peel rule can be switched off before a game begins.	게임을 시작하기 전에 껍질 규칙을 끌 수 있어요.
 The buttons	조작
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	손가락으로는 말을 누르고 갈 곳을 누르거나 끌어 놓아요. 버튼으로는 십자키와 A를 써요.
 Y  Ask for a hint	Y  힌트 보기
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	두 수 앞을 보고, 방심하
 Plans three moves ahead and hardly ever errs.	세 수 앞을 내다보고 실수가 거의 없어요.
 Thinks as far as it can. Beat it if you can!	읽을 수 있는 데까지 다 읽어요. 이길 수 있으면 이겨 보세요!
 Who do you play?	누구와 할까요?
-Peel rule	껍질 규칙
-Leave peels behind: whoever steps on one slides on	껍질을 남길 수 있고, 밟으면 미끄러져요
 No limit	제한 없음
 90 seconds a move	한 수에 90초
 30 seconds a move	한 수에 30초
@@ -216,3 +212,11 @@ The same position for the third time	같은 모양이 세 번 나왔어요
 One side gave up	기권으로 끝났어요
 Ended as a draw	무승부로 끝냈어요
 The time ran out	시간이 다 됐어요
+Classic	클래식 룰
+Open	빈판 룰
+Fair	공평 룰
+Classic rules: there are no peels.	클래식 룰: 바나나 껍질이 없어요.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	빈판 룰: 처음에는 판에 껍질이 없고, 바나나를 잡으면 생겨요.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	공평 룰: 먼저 두는 쪽이 조금 어려워서, 그쪽 파인애플 앞에 껍질 한 장을 깔고 시작해요.
+Draws, time and rules	무승부, 시간, 룰
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	룰은 시작하기 전에 골라요. 공평 룰은 먼저 두는 쪽 파인애플 앞에 껍질 한 장을 깔고 시작해요. 빈판 룰은 깔지 않고 시작해요. 클래식 룰은 껍질이 아예 없어요.

@@ -69,7 +69,7 @@ namespace app
 					p.label(x + 6, y + 10, BOXES[i].name, 15, 118, theme.dim, false, 0);
 					p.label(x + 6, y + 36, std::to_string(BOXES[i].n), 28, 118, theme.ink, true, 0);
 				}
-				const Position start;
+				const Position start((Rule)app.store.set.rule);
 				Trace last;
 				if (has) last = kept.position(kept.plies() - 1).trace(kept.moves().back());
 				drawMini(p, has ? kept.now() : start, has ? kept.setup.mine : 0, 336, 20, 96, has ? &last : nullptr);

@@ -137,10 +137,8 @@ Peels	Schalen
 When you move a piece, you can leave a peel where it stood.	Wenn du eine Figur ziehst, kannst du auf ihr altes Feld eine Schale legen.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Tritt eine Figur auf eine Schale, rutscht sie in gleicher Richtung ein Feld weiter und schlägt eine gegnerische Figur, die dort steht. Am Rand oder vor einer eigenen Figur bleibt sie stehen. Die Schale ist danach weg.
 Take a banana, and you have its peel. You can hold two.	Schlag eine Banane, und du hast ihre Schale. Du kannst höchstens zwei haben.
-Draws and time	Remis und Zeit
 The same position for the third time is a draw, and so are 100 moves each.	Kommt dieselbe Stellung zum dritten Mal vor, ist es remis (unentschieden), ebenso nach je 100 Zügen.
 With a time limit, whoever runs out of time loses.	Mit Zeitlimit verliert, wer keine Zeit mehr hat.
-The peel rule can be switched off before a game begins.	Die Schalenregel lässt sich vor der Partie ausschalten.
 The buttons	Steuerung
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Mit dem Finger: Tippe auf eine Figur und dann auf ihr Ziel, oder zieh sie dorthin. Mit Tasten: Steuerkreuz und A.
 Y  Ask for a hint	Y  Hinweis zeigen
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	Sieht zwei Züge voraus und best
 Plans three moves ahead and hardly ever errs.	Plant drei Züge voraus und macht kaum Fehler.
 Thinks as far as it can. Beat it if you can!	Denkt so weit voraus, wie es geht. Besiege ihn, wenn du kannst!
 Who do you play?	Gegen wen spielst du?
-Peel rule	Schalenregel
-Leave peels behind: whoever steps on one slides on	Lege Schalen: Wer auf eine tritt, rutscht weiter
 No limit	Unbegrenzt
 90 seconds a move	90 Sekunden pro Zug
 30 seconds a move	30 Sekunden pro Zug
@@ -216,3 +212,11 @@ The same position for the third time	Zum dritten Mal dieselbe Stellung
 One side gave up	Eine Seite hat aufgegeben
 Ended as a draw	Als Remis beendet
 The time ran out	Die Zeit ist abgelaufen
+Classic	Klassisch
+Open	Offen
+Fair	Fair
+Classic rules: there are no peels.	Klassische Regeln: Es gibt keine Schalen.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	Offene Regeln: Anfangs liegen keine Schalen auf dem Brett. Du bekommst sie durch geschlagene Bananen.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	Faire Regeln: Vor der Ananas der Seite, die beginnt, liegt eine Schale, denn wer beginnt, hat es etwas schwerer.
+Draws, time and rules	Remis, Zeit und Regeln
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	Die Regeln wählst du vor der Partie. Fair: Vor der Ananas der Seite, die beginnt, liegt eine Schale. Offen: Anfangs liegt dort keine. Klassisch: ohne Schalen.

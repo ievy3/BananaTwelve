@@ -27,7 +27,7 @@ runs = []
 for seed in range(first, first + many):
     r, d = random.Random(seed), tempfile.mkdtemp(prefix='monkey')
     os.mkdir(f'{d}/{ID}'); open(d + '/no-wifi', 'w').close(); open(f'{d}/script', 'w').write(script(r))
-    open(f'{d}/{ID}/settings.conf', 'w').write(f'updates=off\nfast={r.choice(["on", "off"])}\nlevel={r.randrange(1, 6)}\nclock={r.randrange(3)}\ntext={r.choice(languages)}\n')
+    open(f'{d}/{ID}/settings.conf', 'w').write(f'updates=off\nfast={r.choice(["on", "off"])}\nlevel={r.randrange(1, 6)}\nrule={r.randrange(3)}\nclock={r.randrange(3)}\ntext={r.choice(languages)}\n')
     env = dict(os.environ, OBJ='san', SDL_VIDEODRIVER='offscreen', SDL_AUDIODRIVER='dummy', XDG_CONFIG_HOME=d, APP_TEST_ADDRESS=d + '/no-wifi', APP_TEST_SEED=str(seed), APP_SCRIPT=d + '/script', APP_PANEL=r.choice(['640x480', '1024x768']),
         ASAN_OPTIONS='detect_leaks=0', UBSAN_OPTIONS='print_stacktrace=1')
     runs.append((seed, d, subprocess.Popen(['timeout', '-s', 'KILL', str(seconds + 60), 'bash', here + '/tools/wsl-run.sh', 'app'], env=env, stdout=open(d + '/out', 'w'), stderr=subprocess.STDOUT)))

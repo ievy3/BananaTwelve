@@ -15,7 +15,7 @@ namespace app
 		bool fast = false;	// pieces and the computer take less time
 		// what was chosen last for a new game
 		int level = 2;	// the computer's: 1..5
-		bool peels = true;	// the peel rule
+		int rule = 2;	// a Rule of game/rules.h: 0 Classic, 1 Open, 2 Fair
 		int first = 1;	// who begins: 0 me, 1 either, 2 the other one
 		int clock = 0;	// 0: no limit, 1: 90 seconds a move, 2: 30
 	};

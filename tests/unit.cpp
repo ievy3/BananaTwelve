@@ -304,6 +304,15 @@ static void startAndHand()
 		CHECK(e.peels[0] >= 0 && e.peels[0] <= 2 && e.peels[1] >= 0 && e.peels[1] <= 2);
 	}
 	CHECK(Position(false).text() == "CKP/.G./.g./pkc 000-000 00 000 0 0");
+	CHECK(Position(Rule::Classic) == Position(false) && Position(Rule::Open) == Position(true));
+	CHECK(Position(Rule::Fair).text() == "CKP/.G./.g./pkc 000-000 00 020 0 1");
+	{
+		// the pineapple's first step slides over the peel to c3, and the peel is gone
+		Position p(Rule::Fair);
+		CHECK(p.legal(readMove("c1c2")) && p.end() == End::None);
+		p.play(readMove("c1c2"));
+		CHECK(p.text() == "CK./.G./.gP/pkc 000-000 00 000 1 1");
+	}
 	CHECK(cellName(0) == "a1" && cellName(2) == "c1" && cellName(9) == "a4" && cellName(11) == "c4");
 
 	// some by hand, so that both sets of rules are held against what's written down here
@@ -592,7 +601,7 @@ static bool alike(const Match& a, const Match& b)
 	if (a.moves() != b.moves() || a.end() != b.end() || a.winner() != b.winner() || a.hints != b.hints || a.undone != b.undone) return false;
 	for (int i = 0; i <= a.plies(); i++) if (!(a.position(i) == b.position(i)) || a.worth(i) != b.worth(i)) return false;
 	const Setup &s = a.setup, &t = b.setup;
-	return s.two == t.two && s.level == t.level && s.peels == t.peels && s.mine == t.mine && s.clock == t.clock && s.won[0] == t.won[0] && s.won[1] == t.won[1] && s.drawn == t.drawn && a.now().slippery == b.now().slippery;
+	return s.two == t.two && s.level == t.level && s.rule == t.rule && s.mine == t.mine && s.clock == t.clock && s.won[0] == t.won[0] && s.won[1] == t.won[1] && s.drawn == t.drawn && a.now().slippery == b.now().slippery;
 }
 
 static void playAll(Match& m, std::initializer_list<const char*> l) { for (const char* s : l) CHECKP(m.play(readMove(s)), "%s after %s", s, m.now().text().c_str()); }
@@ -605,9 +614,10 @@ static void matches()
 	{
 		Setup s;
 		s.two = true;
-		s.peels = g & 1;
+		s.rule = (Rule)(g / 8 % 3);
 		Match m(s);
-		ref::Pos r = ref::start(s.peels);
+		ref::Pos r = ref::start(s.rule != Rule::Classic);
+		if (s.rule == Rule::Fair) r.wet[5] = true;	// c2
 		std::map<std::string, int> been;
 		been[ref::text(r)] = 1;
 		const bool fro = g % 4 < 2, on = g % 8 > 5;
@@ -640,7 +650,7 @@ static void matches()
 			CHECKP(ref::same(r, m.now()) && m.plies() == ply && m.times() == times, "%s", ref::text(r).c_str());
 			if (m.end() != want || want != End::None) { ends[(int)m.end()]++; break; }
 		}
-		CHECK(m.seen().size() == (size_t)m.plies() + 1 && m.seen().back() == m.now().key() && m.seen()[0] == Position(s.peels).key());
+		CHECK(m.seen().size() == (size_t)m.plies() + 1 && m.seen().back() == m.now().key() && m.seen()[0] == Position(s.rule).key());
 		if (m.over())
 		{
 			const int n = m.plies();
@@ -660,7 +670,7 @@ static void matches()
 	{
 		Setup s;
 		s.two = true;
-		s.peels = rule;
+		s.rule = rule ? Rule::Open : Rule::Classic;
 		Match m(s);
 		playAll(m, {"c1c2", "a4a3", "c2c1", "a3a4"});
 		CHECK(m.times() == 2 && !m.over());
@@ -700,6 +710,16 @@ static void matches()
 		CHECK(!d.play(readMove("c2c1")) && !d.play(Move{}) && d.plies() == 1);
 	}
 
+	// what 0.1.0 kept means what it did: 0 without peels, 1 with them and a bare board; a number nobody knows is no game
+	{
+		const std::string rest = "two=1\nmine=0\nmoves=b2b3 b4b3\n";
+		Match m;
+		CHECK(Match::read("peels=1\n" + rest, m) && m.setup.rule == Rule::Open && !m.position(0).lain && m.now().slippery);
+		CHECK(Match::read("peels=0\n" + rest, m) && m.setup.rule == Rule::Classic && !m.now().slippery);
+		CHECK(Match::read("peels=2\n" + rest, m) && m.setup.rule == Rule::Fair && m.position(0).peelAt(5) && m.again().rule == Rule::Fair);
+		CHECK(!Match::read("peels=3\n" + rest, m) && !Match::read("peels=-1\n" + rest, m));
+	}
+
 	// one after another: the sides change, and what was won is counted for the person, not for the side
 	{
 		Setup s;
@@ -711,7 +731,7 @@ static void matches()
 		a.stop(End::Time, 1);
 		CHECK(a.end() == End::Resigned && a.winner() == 0);
 		Setup n = a.again();
-		CHECK(n.mine == 1 && n.won[0] == 1 && n.won[1] == 0 && n.drawn == 0 && n.level == 4 && n.clock == 30 && n.peels == s.peels && !n.two);
+		CHECK(n.mine == 1 && n.won[0] == 1 && n.won[1] == 0 && n.drawn == 0 && n.level == 4 && n.clock == 30 && n.rule == s.rule && !n.two);
 		Match b(n);
 		b.stop(End::Time, 0);	// side 0 is the computer now
 		n = b.again();
@@ -837,7 +857,7 @@ static void files(const std::string& tmp)
 	// the settings
 	{
 		const std::string d = fresh(tmp, "store");
-		auto same = [](const Settings& a, const Settings& b) { return a.sounds == b.sounds && a.updates == b.updates && a.text == b.text && a.light == b.light && a.odds == b.odds && a.warn == b.warn && a.fast == b.fast && a.level == b.level && a.peels == b.peels && a.first == b.first && a.clock == b.clock; };
+		auto same = [](const Settings& a, const Settings& b) { return a.sounds == b.sounds && a.updates == b.updates && a.text == b.text && a.light == b.light && a.odds == b.odds && a.warn == b.warn && a.fast == b.fast && a.level == b.level && a.rule == b.rule && a.first == b.first && a.clock == b.clock; };
 		Store s;
 		s.load(d);
 		CHECK(same(s.set, Settings()) && s.folder() == d);
@@ -845,12 +865,20 @@ static void files(const std::string& tmp)
 		Store t;
 		t.load(d);
 		CHECK(same(t.set, Settings()));
+		// 0.1.0's switch: only who had turned it off has chosen something
+		for (const char* was : {"off", "on"})
+		{
+			put(d + "/settings.conf", std::string("level=4\npeels=") + was + "\nfirst=2\n");
+			Store o;
+			o.load(d);
+			CHECK(o.set.rule == (std::string(was) == "off" ? 0 : 2) && o.set.level == 4 && o.set.first == 2);
+		}
 		for (int i = 0; i < 200; i++)
 		{
 			Settings& x = s.set;
 			x.sounds = std::vector<std::string>{"", "on", "quiet", "off"}[roll(4)];
 			x.text = std::vector<std::string>{"", "ko", "en", "ja"}[roll(4)];
-			x.updates = roll(2), x.light = roll(2), x.odds = roll(2), x.warn = roll(2), x.fast = roll(2), x.peels = roll(2);
+			x.updates = roll(2), x.light = roll(2), x.odds = roll(2), x.warn = roll(2), x.fast = roll(2), x.rule = (int)roll(3);
 			x.level = 1 + (int)roll(5), x.first = (int)roll(3), x.clock = (int)roll(3);
 			s.save();
 			Store u;
@@ -863,7 +891,7 @@ static void files(const std::string& tmp)
 			put(d + "/settings.conf", damaged(good, "0123456789=\n -onfight"));
 			Store x;
 			x.load(d);
-			CHECKP(x.set.level >= 1 && x.set.level <= 5 && x.set.first >= 0 && x.set.first <= 2 && x.set.clock >= 0 && x.set.clock <= 2, "%s", whole(d + "/settings.conf").c_str());
+			CHECKP(x.set.level >= 1 && x.set.level <= 5 && x.set.first >= 0 && x.set.first <= 2 && x.set.clock >= 0 && x.set.clock <= 2 && x.set.rule >= 0 && x.set.rule <= 2, "%s", whole(d + "/settings.conf").c_str());
 		}
 		CHECK(writeWhole(d + "/a", "one") && writeWhole(d + "/a", "two") && whole(d + "/a") == "two" && !there(d + "/a.new"));
 		CHECK(removeWhole(d + "/a") && !there(d + "/a") && removeWhole(d + "/a"));
@@ -1004,11 +1032,11 @@ static void brains()
 		CHECKP(lawful(r, playAs(kept, level, e, seen, d, &halt)), "%s: level %d, stopped", ref::text(r).c_str(), level);
 	}
 	// whole games among them
-	for (int g = 0; g < 8 / (SLOW > 1 ? 4 : 1); g++)
+	for (int g = 0; g < (SLOW > 1 ? RULES : 8); g++)
 	{
 		Setup s;
 		s.two = true;
-		s.peels = g & 1;
+		s.rule = (Rule)(g % 3);
 		Match m(s);
 		while (!m.over())
 		{

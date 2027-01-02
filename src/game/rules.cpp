@@ -25,6 +25,11 @@ namespace app
 		if (!slippery) peels[0] = peels[1] = 0;
 	}
 
+	Position::Position(Rule r) : Position(r != Rule::Classic)
+	{
+		if (r == Rule::Fair) lain = 1 << 5;	// c2
+	}
+
 	void Position::moves(std::vector<Move>& out) const
 	{
 		out.clear();

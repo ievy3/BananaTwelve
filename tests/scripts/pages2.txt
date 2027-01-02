@@ -73,6 +73,9 @@ wait 120
 shot 04-choices-3
 tap 320 240
 wait 120
+shot 05-open
+tap 525 240
+wait 120
 shot 05-no-peels
 tap 320 430
 wait 600

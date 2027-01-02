@@ -22,9 +22,9 @@ namespace app
 			{N_("Peels"), {N_("Take a banana, and you have its peel. You can hold two."),
 				N_("When you move a piece, you can leave a peel where it stood."),
 				N_("A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.")}},
-			{N_("Draws and time"), {N_("The same position for the third time is a draw, and so are 100 moves each."),
+			{N_("Draws, time and rules"), {N_("The same position for the third time is a draw, and so are 100 moves each."),
 				N_("With a time limit, whoever runs out of time loses."),
-				N_("The peel rule can be switched off before a game begins.")}},
+				N_("You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.")}},
 			{N_("The buttons"), {N_("By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A."),
 				N_("X  Get a peel ready"), N_("Y  Ask for a hint")}}};
 		constexpr int COUNT = sizeof PAGES / sizeof *PAGES;
@@ -71,7 +71,7 @@ namespace app
 				if (n != 5 && n != 6) picture(p, n);
 				const int x = n == 5 || n == 6 ? 60 : 300, w = W - x - 24;
 				int y = 74;
-				if (n == 5 || n == 6) y = 110;
+				if (n == 6) y = 110;
 				for (const char* l : g.lines)
 				{
 					if (!l) break;

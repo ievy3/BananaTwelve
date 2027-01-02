@@ -137,10 +137,8 @@ Peels	香蕉皮
 When you move a piece, you can leave a peel where it stood.	走棋時，可以在棋子原本的格子留下一片香蕉皮。
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	踩到香蕉皮的棋子會往同一個方向再滑一格，那裡有對方棋子就吃掉。如果前面是棋盤邊緣或己方棋子，就停在香蕉皮那一格。踩過的香蕉皮會消失。
 Take a banana, and you have its peel. You can hold two.	吃掉香蕉，就能拿到一片香蕉皮。手上最多拿兩片。
-Draws and time	和局與時間
 The same position for the third time is a draw, and so are 100 moves each.	同一個局面第三次出現，算和局；雙方各走滿 100 步，也算和局。
 With a time limit, whoever runs out of time loses.	限時對局中，超時的一方就輸了。
-The peel rule can be switched off before a game begins.	開局前可以關閉香蕉皮規則。
 The buttons	操作方式
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	觸控：先點棋子，再點要去的格子，或直接拖過去。按鍵：用十字鍵和 A。
 Y  Ask for a hint	Y  看提示
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	會往後看兩步，你一粗�
 Plans three moves ahead and hardly ever errs.	會往後盤算三步，幾乎不會失誤。
 Thinks as far as it can. Beat it if you can!	能算多遠就算多遠。看你能不能打敗牠！
 Who do you play?	你要挑戰誰？
-Peel rule	香蕉皮規則
-Leave peels behind: whoever steps on one slides on	走棋時可以留下香蕉皮，誰踩到就多滑一格
 No limit	不限時
 90 seconds a move	每步 90 秒
 30 seconds a move	每步 30 秒
@@ -216,3 +212,11 @@ The same position for the third time	同一個局面第三次出現
 One side gave up	一方認輸
 Ended as a draw	雙方同意和局
 The time ran out	時間用完了
+Classic	經典
+Open	空盤
+Fair	公平
+Classic rules: there are no peels.	經典規則：沒有香蕉皮。
+Open rules: no peels lie on the board at first. They come from the bananas you take.	空盤規則：開局時棋盤上沒有香蕉皮，吃掉香蕉才會得到。
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	公平規則：先走稍微吃虧，所以先走一方的鳳梨前面會放一片香蕉皮。
+Draws, time and rules	和局、時間與規則
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	規則在開局前選擇。公平：先走一方的鳳梨前面放一片香蕉皮。空盤：開局時不放。經典：完全沒有香蕉皮。

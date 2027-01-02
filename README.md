@@ -34,7 +34,7 @@
 - **Five computer opponents**, from Baby Monkey, who forgets half the rules, to Dr. Banana, who thinks as far as it can.
 - **Two players on one handheld.** Marks at the pieces' edges show where each one can go, from both sides of the table.
 - **60 puzzles:** win by force in one to four moves.
-- **The peel rule**, which is this game's own. It can be switched off.
+- **The peel rule**, which is this game's own, and **three sets of rules** to choose from: fair, open and classic.
 - **Hints**, moves to take back, a warning when your chief is in danger, and an optional limit of 90 or 30 seconds a move.
 - **Who stands better:** a bar moves with every move, and after the game you can go through it and see the mistakes.
 - **No Wi-Fi and no account needed.** A game that is under way is kept when you quit.
@@ -59,11 +59,23 @@ Each side has four pieces on a board of 3 by 4 cells. Take turns moving one piec
 
 ### The peel rule
 
-- **Take a banana, and you have its peel.** You can hold two. Nobody has one at the start.
+- **Take a banana, and you have its peel.** You can hold two. Nobody has one in hand at the start.
 - When you move a piece, you can **leave a peel** on the cell it came from.
 - **Any piece that steps on a peel slides** one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stops on the peel's cell. Either way the peel is gone.
 
 So a peel can be a trap for a piece that comes too close, or a ramp that gives your own piece a second step.
+
+### Three sets of rules
+
+You choose one before each game. A game you go on with keeps the rules it began with.
+
+| Rules | At the start | The first side's share* | Draws* |
+|---|---|---|---|
+| **Fair** (the default) | a peel lies before the pineapple of the side that begins | 52% | 2% |
+| **Open** | no peel lies on the board | 46% | 12% |
+| **Classic** | there are no peels in the whole game | 45% | 25% |
+
+\* Clever Chimp, the fourth level, against itself in 240 to 765 games; a draw counts as half. Going first is a little harder here, and the peel makes up for it.
 
 ## Install
 

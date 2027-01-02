@@ -41,17 +41,27 @@ namespace app
 
 	enum class End : int8_t { None, Caught, Camp, Stuck, Repeated, Long, Resigned, Agreed, Time };
 
+	// What a game is played by. (The numbers stand in match.save: they stay)
+	enum class Rule : int8_t
+	{
+		Classic,	// without peels
+		Open,	// peels come from the bananas that are taken
+		Fair,	// and one lies before the pineapple of the side that begins: going first is a little harder (tools/balance.sh)
+	};
+	constexpr int RULES = 3;
+
 	struct Position
 	{
 		static constexpr int8_t EMPTY = -1;
 		std::array<int8_t, CELLS> at;	// EMPTY, or kind + side * KINDS
 		int8_t held[2][HELD] = {};
-		int8_t peels[2] = {0, 0};	// in the hand. None to begin with: of all the numbers tried, that's the fairest (tools/balance.sh)
+		int8_t peels[2] = {0, 0};	// in the hand. None to begin with: of all the numbers tried, that's the fairest
 		uint16_t lain = 0;	// a bit for each cell a peel lies on
 		int8_t turn = 0;
 		bool slippery = true;	// the peel rule is on
 
-		explicit Position(bool peelRule = true);
+		explicit Position(bool peelRule = true);	// nothing lies on the board yet
+		explicit Position(Rule r);
 		static int side(int8_t p) { return p >= KINDS; }
 		static Kind kind(int8_t p) { return (Kind)(p % KINDS); }
 		static int8_t piece(Kind k, int side) { return (int8_t)(k + side * KINDS); }

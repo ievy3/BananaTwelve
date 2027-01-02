@@ -67,7 +67,8 @@ namespace app
 			else if (k == "warn") set.warn = v != "off";
 			else if (k == "fast") set.fast = v == "on";
 			else if (k == "level") number(v, 1, 5, set.level);
-			else if (k == "peels") set.peels = v != "off";
+			else if (k == "rule") number(v, 0, 2, set.rule);
+			else if (k == "peels") { if (v == "off") set.rule = 0; }	// (0.1.0's switch. On was how it came: that's no choice of anyone's)
 			else if (k == "first") number(v, 0, 2, set.first);
 			else if (k == "clock") number(v, 0, 2, set.clock);
 		}
@@ -77,6 +78,6 @@ namespace app
 	{
 		auto on = [](bool b) { return b ? "on" : "off"; };
 		writeWhole(dir + "/settings.conf", "text=" + set.text + "\ntheme=" + (set.light ? "light" : "dark") + "\nsounds=" + set.sounds + "\nupdates=" + on(set.updates) + "\nodds=" + on(set.odds) + "\nfast=" + on(set.fast)
-			+ "\nwarn=" + on(set.warn) + "\nlevel=" + std::to_string(set.level) + "\npeels=" + on(set.peels) + "\nfirst=" + std::to_string(set.first) + "\nclock=" + std::to_string(set.clock) + "\n");
+			+ "\nwarn=" + on(set.warn) + "\nlevel=" + std::to_string(set.level) + "\nrule=" + std::to_string(set.rule) + "\nfirst=" + std::to_string(set.first) + "\nclock=" + std::to_string(set.clock) + "\n");
 	}
 }

@@ -137,10 +137,8 @@ Peels	As cascas
 When you move a piece, you can leave a peel where it stood.	Ao mover uma peça, você pode deixar uma casca onde ela estava.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	A peça que pisa em uma casca escorrega mais uma casa na mesma direção e captura a peça rival que estiver ali. Na borda, ou diante de uma peça aliada, fica onde está. A casca sempre some.
 Take a banana, and you have its peel. You can hold two.	Capture uma banana e fique com a casca. Você pode guardar até duas.
-Draws and time	Empates e tempo
 The same position for the third time is a draw, and so are 100 moves each.	É empate se a mesma posição aparecer pela terceira vez, ou após 100 jogadas de cada lado.
 With a time limit, whoever runs out of time loses.	Com limite de tempo, perde quem ficar sem tempo.
-The peel rule can be switched off before a game begins.	A regra das cascas pode ser desligada antes de começar.
 The buttons	Os controles
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Com o dedo: toque em uma peça e depois no destino, ou arraste. Com os botões: o direcional e A.
 Y  Ask for a hint	Y  Pedir uma dica
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	Enxerga duas jogadas à frente e
 Plans three moves ahead and hardly ever errs.	Planeja três jogadas à frente e quase nunca erra.
 Thinks as far as it can. Beat it if you can!	Pensa até onde consegue. Vença, se for capaz!
 Who do you play?	Contra quem jogar?
-Peel rule	Regra das cascas
-Leave peels behind: whoever steps on one slides on	Deixe cascas para trás: quem pisar em uma escorrega
 No limit	Sem limite
 90 seconds a move	90 segundos por jogada
 30 seconds a move	30 segundos por jogada
@@ -216,3 +212,11 @@ The same position for the third time	A mesma posição pela terceira vez
 One side gave up	Um dos lados desistiu
 Ended as a draw	Terminou em empate
 The time ran out	O tempo acabou
+Classic	Clássicas
+Open	Abertas
+Fair	Justas
+Classic rules: there are no peels.	Regras clássicas: não há cascas.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	Regras abertas: no início não há cascas no tabuleiro. Você as ganha ao capturar bananas.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	Regras justas: há uma casca na frente do abacaxi de quem começa, porque começar é um pouco mais difícil.
+Draws, time and rules	Empates, tempo e regras
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	As regras são escolhidas antes da partida. Justas: há uma casca na frente do abacaxi de quem começa. Abertas: no início não há nenhuma. Clássicas: sem cascas.

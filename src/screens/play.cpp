@@ -268,7 +268,7 @@ namespace app
 			void peel()
 			{
 				if (!mayMove()) return;
-				if (!m.setup.peels) { app.toast(tr("This game is without peels")); return; }
+				if (!m.now().slippery) { app.toast(tr("This game is without peels")); return; }
 				if (!input.canPeel()) { app.toast(tr("No peel in your hand. Take a banana to get one")); return; }
 				input.peel();
 				fill();
@@ -376,14 +376,14 @@ namespace app
 				else
 				{
 					const bool mine = mayMove();
-					if (m.setup.peels)
+					if (m.now().slippery)
 					{
 						Tile& t = add(X, y0, w, tr("Leave a peel"), Icon::None, [this] { peel(); });
 						t.with([](Panel& p, SDL_Rect r) { p.piece(PEEL, r.x, r.y, r.w); });
 						t.on = input.peelReady();
 						t.off = !mine || !input.canPeel();
 					}
-					add(m.setup.peels ? X + w + 8 : X, y0, m.setup.peels ? w : WIDE, hinted ? tr("Play it") : tr("Hint"), Icon::Star, [this] { hint(); }).off = !mine;
+					add(m.now().slippery ? X + w + 8 : X, y0, m.now().slippery ? w : WIDE, hinted ? tr("Play it") : tr("Hint"), Icon::Star, [this] { hint(); }).off = !mine;
 					add(X, y1, w, tr("Take back"), Icon::Undo, [this] { takeBack(); }).off = !m.canTakeBack() || motion.active();
 					add(X + w + 8, y1, w, tr("Menu"), Icon::Menu, [this] { openMenu(); });
 				}
@@ -444,7 +444,7 @@ namespace app
 			{
 				const int side = above ? !below() : below();
 				const bool computer = !m.setup.two && side != m.setup.mine;
-				drawPlate(p, above ? 94 : 350, sideName(m.setup, side), side, computer ? m.setup.level : 0, hands.peels[side], m.setup.peels, !m.over() && m.now().turn == side && !motion.active());
+				drawPlate(p, above ? 94 : 350, sideName(m.setup, side), side, computer ? m.setup.level : 0, hands.peels[side], m.now().slippery, !m.over() && m.now().turn == side && !motion.active());
 			}
 			const Said s = status();
 			const auto lines = p.wrap(s.text, s.strong ? 19 : 17, WIDE - 8, 2, s.strong);
@@ -545,7 +545,7 @@ namespace app
 			const int n = m.plies(), most = 5, from = std::max(0, n - most);
 			if (!n)
 			{
-				const auto lines = p.wrap(s.peels ? tr("Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides") : tr("Take the chief, or bring yours into the other camp"), 16, 600, 2);
+				const auto lines = p.wrap(s.rule != Rule::Classic ? tr("Take a banana and you have its peel. X, then a move: it stays behind, and whoever steps on it slides") : tr("Take the chief, or bring yours into the other camp"), 16, 600, 2);
 				for (size_t i = 0; i < lines.size(); i++) p.label(20, y + 46 - 13 * (int)lines.size() + 26 * (int)i, lines[i], 16, 600, theme.dim, false, 0);
 				return;
 			}

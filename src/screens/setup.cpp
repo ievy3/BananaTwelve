@@ -37,7 +37,7 @@ namespace app
 				if (two)
 				{
 					drawHead(p, tr("Two players"), "");
-					drawMini(p, Position(s.peels), 0, 40, 84, 84);
+					drawMini(p, Position((Rule)s.rule), 0, 40, 84, 84);
 					drawCard(p, 330, 74, 294, 360);
 					int y = 92;
 					for (const char* t : {N_("Yellow sits at the bottom and begins, violet at the top."), N_("The marks at a piece's edge show where it can go, so both of you can read them."), N_("The menu can turn the board around.")})
@@ -45,6 +45,7 @@ namespace app
 						for (auto& l : p.wrap(tr(t), 17, 262, 5)) { p.label(346, y, l, 17, 262, theme.ink); y += 27; }
 						y += 14;
 					}
+					about(p);
 					return;
 				}
 				static const char* const ABOUT[] = {
@@ -68,15 +69,24 @@ namespace app
 					p.label(x + 6, 354, BOXES[i].name, 15, 126, theme.dim, false, 0);
 					p.label(x + 6, 378, std::to_string(BOXES[i].n), 24, 126, theme.ink, true, 0);
 				}
+				about(p);
 			}
 
 		private:
+			// the rules that are chosen, at the foot of the top panel
+			void about(Panel& p)
+			{
+				static const char* const WORDS[RULES] = {N_("Classic rules: there are no peels."), N_("Open rules: no peels lie on the board at first. They come from the bananas you take."),
+					N_("Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.")};
+				const auto lines = p.wrap(tr(WORDS[app.store.set.rule]), 15, 600, 2);
+				for (size_t i = 0; i < lines.size(); i++) p.label(20, (lines.size() > 1 ? 435 : 446) + 19 * (int)i, lines[i], lines.size() > 1 ? 14 : 15, 600, theme.dim, false, 0);
+			}
 			void begin()
 			{
 				Setup s;
 				s.two = two;
 				s.level = app.store.set.level;
-				s.peels = app.store.set.peels;
+				s.rule = (Rule)app.store.set.rule;
 				s.clock = CLOCKS[app.store.set.clock];
 				const int first = app.store.set.first;
 				s.mine = two || first == 0 ? 0 : first == 2 ? 1 : (int)(app.dice() >> 33 & 1);
@@ -100,8 +110,17 @@ namespace app
 					y += 126;
 				}
 				const int h = two ? 92 : 76;
-				tiles.all.push_back({{16, y, 608, h}, tr("Peel rule"), tr("Leave peels behind: whoever steps on one slides on"), [this] { app.store.set.peels = !app.store.set.peels; changed(); }, 19});
-				tiles.all.back().with([](Panel& p, SDL_Rect r) { p.piece(PEEL, r.x, r.y, r.w); }).toggle = s.peels;
+				static const char* const NAMES[RULES] = {N_("Classic"), N_("Open"), N_("Fair")};
+				for (int i = 0; i < RULES; i++)
+				{
+					const int rule = RULES - 1 - i;	// (the one it comes with first)
+					tiles.all.push_back({{16 + i * 205, y, 198, h}, tr(NAMES[rule]), "", [this, rule] { app.store.set.rule = rule; changed(); }, 19, s.rule == rule});
+					tiles.all.back().with([rule](Panel& p, SDL_Rect r) {
+						if (rule == (int)Rule::Open) { p.piece(PEEL, r.x, r.y, r.w); return; }
+						p.piece(rule == (int)Rule::Fair ? Pine : Chief, r.x, r.y, r.w);
+						if (rule == (int)Rule::Fair) p.piece(PEEL, r.x + r.w * 2 / 5, r.y + r.h * 2 / 5, r.w * 3 / 5);
+					});
+				}
 				y += h + 8;
 				static const char* const CLOCK[] = {N_("No limit"), N_("90 seconds a move"), N_("30 seconds a move")};
 				auto clock = [this] { app.store.set.clock = (app.store.set.clock + 1) % 3; changed(); };

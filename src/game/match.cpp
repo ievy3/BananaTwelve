@@ -10,7 +10,7 @@
 
 namespace app
 {
-	Match::Match(const Setup& s) : setup(s), at{Position(s.peels)}, worths{UNKNOWN} {}
+	Match::Match(const Setup& s) : setup(s), at{Position(s.rule)}, worths{UNKNOWN} {}
 
 	std::vector<uint64_t> Match::seen() const
 	{
@@ -80,7 +80,7 @@ namespace app
 	std::string Match::text() const
 	{
 		std::ostringstream o;
-		o << "two=" << setup.two << "\nlevel=" << setup.level << "\npeels=" << setup.peels << "\nmine=" << setup.mine << "\nclock=" << setup.clock
+		o << "two=" << setup.two << "\nlevel=" << setup.level << "\npeels=" << (int)setup.rule << "\nmine=" << setup.mine << "\nclock=" << setup.clock
 			<< "\nrow=" << setup.won[0] << ' ' << setup.won[1] << ' ' << setup.drawn << "\nused=" << hints << ' ' << undone << "\nmoves=";
 		for (size_t i = 0; i < made.size(); i++) o << (i ? " " : "") << moveText(made[i]);
 		o << "\nworth=";
@@ -105,7 +105,7 @@ namespace app
 			const int n = atoi(v.c_str());
 			if (k == "two") u.two = n == 1;
 			else if (k == "level") { if (n < 1 || n > 5) return false; u.level = n; }
-			else if (k == "peels") u.peels = n == 1;
+			else if (k == "peels") { if (n < 0 || n >= RULES) return false; u.rule = (Rule)n; }	// (0.1.0 had 0 and 1, and they mean the same)
 			else if (k == "mine") u.mine = n == 1;
 			else if (k == "clock") u.clock = std::clamp(n, 0, 600);
 			else if (k == "row") { if (sscanf(v.c_str(), "%d %d %d", &u.won[0], &u.won[1], &u.drawn) != 3) return false; for (int* x : {&u.won[0], &u.won[1], &u.drawn}) *x = std::clamp(*x, 0, 9999); }

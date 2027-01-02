@@ -14,6 +14,7 @@ template<class F> static int game(bool peel, int opening, uint64_t seed, F choos
 {
 	Position p(peel);
 	if (peel) if (const char* e = getenv("PEELS")) { p.peels[0] = (int8_t)(e[0] - '0'); p.peels[1] = (int8_t)(e[1] - '0'); }
+	if (peel) if (const char* e = getenv("LAIN")) p.lain = (uint16_t)strtol(e, nullptr, 16);	// (peels on the board: bit 0 is a1, bit 11 c4)
 	std::vector<uint64_t> seen{p.key()};
 	std::map<uint64_t, int> times{{p.key(), 1}};
 	bool laid = false;

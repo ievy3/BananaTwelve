@@ -137,10 +137,8 @@ Peels	Шкурки
 When you move a piece, you can leave a peel where it stood.	Делая ход, можно оставить шкурку на клетке, с которой ушла фигура.
 A piece that steps on a peel slides one cell further the same way, and takes an enemy that stands there. At the edge, or before a piece of its own side, it stays where it is. The peel is gone then.	Фигура, наступив на шкурку, скользит ещё на клетку в ту же сторону и берёт чужую фигуру, если наткнётся на неё. У края доски или перед своей фигурой она не скользит. Шкурка в любом случае исчезает.
 Take a banana, and you have its peel. You can hold two.	Возьми банан, и получишь его шкурку. Хранить можно до двух.
-Draws and time	Ничья и время
 The same position for the third time is a draw, and so are 100 moves each.	Одна и та же позиция в третий раз — ничья. По 100 ходов у каждого — тоже ничья.
 With a time limit, whoever runs out of time loses.	Если время ограничено, проигрывает тот, у кого оно вышло.
-The peel rule can be switched off before a game begins.	Правило шкурок можно отключить перед началом партии.
 The buttons	Управление
 By finger: tap a piece and then where it goes, or drag it. With the buttons: the D-pad and A.	Пальцем: нажми на фигуру, затем на нужную клетку — или просто перетащи фигуру. Кнопками: крестовина и A.
 Y  Ask for a hint	Y  Подсказка
@@ -179,8 +177,6 @@ Sees two moves ahead and punishes carelessness.	Видит на два хода 
 Plans three moves ahead and hardly ever errs.	Планирует на три хода вперёд и почти не ошибается.
 Thinks as far as it can. Beat it if you can!	Просчитывает всё, что может. Победи, если сумеешь!
 Who do you play?	С кем сыграешь?
-Peel rule	Правило шкурок
-Leave peels behind: whoever steps on one slides on	Оставляй шкурки: кто наступил, скользит дальше
 No limit	Без ограничений
 90 seconds a move	90 секунд на ход
 30 seconds a move	30 секунд на ход
@@ -216,3 +212,11 @@ The same position for the third time	Одна и та же позиция в т�
 One side gave up	Один из игроков сдался
 Ended as a draw	Игроки договорились о ничьей
 The time ran out	Время вышло
+Classic	Классика
+Open	Открытые
+Fair	Честные
+Classic rules: there are no peels.	Классические правила: шкурок нет.
+Open rules: no peels lie on the board at first. They come from the bananas you take.	Открытые правила: сначала на доске нет шкурок. Они достаются за взятые бананы.
+Fair rules: a peel lies before the pineapple of the side that begins, because going first is a little harder.	Честные правила: перед ананасом начинающей стороны лежит шкурка, ведь ходить первым чуть труднее.
+Draws, time and rules	Ничья, время и правила
+You choose the rules before a game. Fair: one peel lies before the pineapple of the side that begins. Open: none lies there at first. Classic: without peels.	Правила выбирают перед партией. Честные: перед ананасом начинающей стороны лежит одна шкурка. Открытые: сначала её там нет. Классика: без шкурок.
